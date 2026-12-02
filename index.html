@@ -1,0 +1,1524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebrew Exam &mdash; Study Guide</title>
+<meta name="description" content="Introduction to Biblical Languages, Hebrew exam: vowels, Shewa, final forms, begadkephat and daghesh, transliteration, nouns, prepositions, adjectives, pronouns, word order, verbs, and the 60 vocabulary words.">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hebrew Exam">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hebrew Exam &mdash; Study Guide">
+<meta property="og:description" content="The professor's Hebrew exam study guide with answers, the 60 words, and practice.">
+<meta property="og:url" content="https://daniel-projectt.github.io/hebrew-exam/">
+<meta property="og:image" content="https://daniel-projectt.github.io/hebrew-exam/preview.png">
+<style>
+:root{
+  --bg:#f5f1e8;
+  --surface:#fffdf7;
+  --surface-2:#faf6ec;
+  --ink:#1d1b17;
+  --ink-soft:#4b463d;
+  --muted:#8c8475;
+  --line:#e2dac8;
+  --line-strong:#cabfa8;
+  --gold:#9a7a44;
+  --gold-soft:#c6a469;
+  --ok:#3c6a51;
+  --ok-bg:#e8f0ea;
+  --bad:#9c3a2d;
+  --bad-bg:#f8e7e4;
+  --shadow:0 1px 2px rgba(29,27,23,.05), 0 10px 28px rgba(29,27,23,.05);
+  --serif:"Palatino Linotype","Book Antiqua",Palatino,Cambria,"Times New Roman",serif;
+  --greek:"Palatino Linotype",Cambria,"Times New Roman","Gentium Plus",serif;
+  --sans:Optima,Candara,"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--serif);
+  font-size:17px;line-height:1.6;
+  color:var(--ink);
+  background-color:var(--bg);
+  background-image:radial-gradient(900px 520px at 50% -8%,#fffdf7 0%,rgba(255,253,247,0) 72%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+.gk{font-family:var(--greek)}
+
+/* ---------- engraved side rails ---------- */
+/* Slim by default (phones): a ruled margin with one diamond.
+   Wider screens grow it into the flourish from the masthead, turned on its side. */
+.rail{position:fixed;top:0;bottom:0;width:22px;display:none;flex-direction:column;align-items:center;justify-content:center;color:var(--gold-soft);pointer-events:none;z-index:0}
+.rail.left{left:0}
+.rail.right{right:0;transform:scaleX(-1)}
+.rail .stem{flex:1 1 auto;width:1px;min-height:24px;background:linear-gradient(to bottom,transparent,currentColor 20%,currentColor 80%,transparent);opacity:.42}
+.rail .bead{flex:0 0 auto;width:6px;height:6px;background:currentColor;transform:rotate(45deg);opacity:.7;margin:10px 0}
+.rail .vine{display:none;flex:0 1 auto;width:34px;height:250px;min-height:120px;opacity:.7}
+.rail .bead.bot{display:none}
+@media (min-height:520px){ .rail{display:flex} }
+@media (min-width:1180px) and (min-height:560px){
+  .rail{width:62px}
+  .rail .vine,.rail .bead.bot{display:block}
+  .rail .vine{margin:0}
+  .rail .vine{flex:0 1 auto}
+}
+@media (min-width:1380px){ .rail{width:84px} .rail .vine{width:46px;height:330px} }
+@media (min-width:1600px){ .rail{width:104px} .rail .vine{width:56px;height:410px} }
+
+/* ---------- masthead ---------- */
+header{text-align:center;padding-block:44px 4px}
+.eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
+h1{font-weight:400;font-size:clamp(32px,6.2vw,54px);line-height:1.08;margin:0;letter-spacing:.005em}
+.sub{margin:12px 0 0;color:var(--muted);font-style:italic;font-size:16px}
+.orn{color:var(--gold-soft);display:block;margin:16px auto 0;width:min(320px,82%);height:auto}
+.h2{font-weight:400;font-size:23px;text-align:center;margin:36px 0 6px;letter-spacing:.01em}
+.h2 + .lead{margin-top:0}
+.lead{text-align:center;font-style:italic;color:var(--muted);font-size:15px;max-width:640px;margin:0 auto 18px;line-height:1.55}
+.divider{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold-soft);margin:6px auto 18px;max-width:220px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:currentColor;opacity:.6}
+.divider span{font-size:8px}
+
+/* ---------- topics + modes ---------- */
+.topics{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin:26px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:5px 0}
+.topic-btn{font-family:var(--sans);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;padding:13px 18px;background:none;border:0;color:var(--muted);cursor:pointer;border-radius:2px;transition:color .18s,box-shadow .18s;min-height:44px}
+.topic-btn:hover{color:var(--ink)}
+.topic-btn[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+.intro{text-align:center;font-style:italic;color:var(--muted);margin:24px auto 0;max-width:640px;font-size:15.5px;line-height:1.55}
+.modes{display:flex;justify-content:center;margin:18px 0 22px}
+.hint{text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--muted);margin:-6px 0 18px;line-height:1.6}
+.topic[hidden],.panel[hidden]{display:none}
+
+/* ---------- generic controls ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin:0 0 22px}
+.toolbar.tight{margin:14px 0 0}
+.btn{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:11px 17px;min-height:42px;background:var(--surface);border:1px solid var(--line-strong);border-radius:2px;color:var(--ink-soft);cursor:pointer;transition:.18s}
+.btn:hover{border-color:var(--gold);color:var(--gold)}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#f7f3ea}
+.btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#fffdf7}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-strong);border-radius:2px;overflow:hidden;background:var(--surface)}
+.seg button{font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;min-height:40px;background:none;border:0;border-right:1px solid var(--line);color:var(--muted);cursor:pointer;transition:.18s}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--surface-2);color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+.seg button:hover{color:var(--ink)}
+.label{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+button:focus-visible,.tile:focus-visible,.answer:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.spk{background:none;border:0;color:var(--line-strong);cursor:pointer;padding:6px;line-height:0;border-radius:50%;transition:.18s;vertical-align:middle}
+.spk:hover{color:var(--gold);background:var(--surface-2)}
+
+/* ---------- engraved bits ---------- */
+.engraved{color:#fffdf5;-webkit-text-stroke:.6px rgba(150,118,64,.7);text-shadow:-1px -1px 0 #fff,2px 3px 5px rgba(96,78,48,.28)}
+.card-corners{position:relative}
+.card-corners .c{position:absolute;width:42px;height:42px;color:var(--gold-soft);opacity:.85;pointer-events:none}
+.c.tl{top:6px;left:6px}.c.tr{top:6px;right:6px;transform:scaleX(-1)}.c.bl{bottom:6px;left:6px;transform:scaleY(-1)}.c.br{bottom:6px;right:6px;transform:scale(-1)}
+
+/* ---------- review grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));gap:14px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:20px 14px 16px;text-align:center;box-shadow:var(--shadow)}
+.card.masked{cursor:pointer}
+.card .num{position:absolute;top:9px;left:12px;font-family:var(--sans);font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.card .spk{position:absolute;top:5px;right:6px}
+.glyphs{font-family:var(--greek);font-size:46px;line-height:1.15;letter-spacing:.04em}
+.glyphs .lo,.lo{color:var(--gold)}
+.name{font-family:var(--sans);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:10px}
+.tr{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:3px}
+.sound{font-style:italic;font-size:14.5px;color:var(--ink-soft);margin-top:7px;line-height:1.4}
+.veil{filter:blur(9px);transition:filter .25s;user-select:none}
+.veil.shown{filter:none}
+.note{text-align:center;font-style:italic;color:var(--muted);font-size:14.5px;margin:22px auto 0;max-width:640px;line-height:1.55}
+
+/* ---------- flashcards ---------- */
+.flashWrap{max-width:470px;margin:0 auto}
+.flash{perspective:1400px;height:350px;cursor:pointer}
+.flashInner{position:relative;width:100%;height:100%;transition:transform .55s cubic-bezier(.4,.1,.2,1);transform-style:preserve-3d}
+.flash.flipped .flashInner{transform:rotateY(180deg)}
+.flash.noanim .flashInner{transition:none}   /* snap back to the front, so the next card's back never shows mid-turn */
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 34px;overflow:auto;text-align:center}
+.face.back{transform:rotateY(180deg);background:var(--surface-2)}
+.face .big{font-family:var(--greek);font-size:clamp(66px,15vw,104px);line-height:1;letter-spacing:.03em}
+.face .mid{font-family:var(--sans);font-size:clamp(22px,5.5vw,34px);letter-spacing:.14em;text-transform:uppercase}
+.face .hint{font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:16px 0 0}
+.face .bname{font-family:var(--sans);font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:12px}
+.face .btr{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:5px}
+.face .bsound{font-style:italic;font-size:15px;margin-top:9px;color:var(--ink-soft);line-height:1.45}
+.face .forms{font-family:var(--greek);font-size:21px;margin-top:10px;color:var(--gold);line-height:1.4}
+.progress{height:2px;background:var(--line);margin:18px 0 10px;border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.counter{text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin:0}
+
+/* ---------- match ---------- */
+.matchGrid{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;align-items:start}
+.col h3{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:0 0 12px;text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:9px}
+.tile{aspect-ratio:1;display:grid;place-items:center;font-family:var(--greek);font-size:31px;background:var(--surface);border:1px solid var(--line);border-radius:3px;cursor:pointer;color:var(--ink);transition:.16s;box-shadow:var(--shadow)}
+.tile:hover{border-color:var(--gold-soft)}
+.tiles.wide{grid-template-columns:repeat(auto-fill,minmax(126px,1fr))}
+.tiles.wide .tile{aspect-ratio:auto;min-height:58px;padding:10px 8px;font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;text-align:center;line-height:1.35}
+.tiles.wide.sound .tile{font-family:var(--serif);font-size:14px;letter-spacing:0;text-transform:none;font-style:italic}
+.tile.sel{border-color:var(--gold);box-shadow:0 0 0 2px rgba(154,122,68,.22)}
+.tile.done{opacity:.3;pointer-events:none;border-style:dashed;color:var(--ok);border-color:var(--ok)}
+.tile.bad{animation:shake .36s;border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+.scoreline{text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+.scoreline b{color:var(--ink);font-weight:400}
+.banner{text-align:center;background:var(--ok-bg);border:1px solid #cbdcd0;color:var(--ok);border-radius:3px;padding:14px;margin:0 0 20px;font-style:italic}
+
+/* ---------- quiz / practice ---------- */
+.quizWrap{max-width:680px;margin:0 auto}
+.dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:24px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--line-strong);transition:.2s}
+.dots i.on{background:var(--gold);transform:scale(1.35)}
+.dots i.ok{background:var(--ok)}
+.dots i.no{background:var(--bad)}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:34px 30px 30px}
+.qnum{font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-align:center}
+.qtext{text-align:center;font-size:20px;margin:12px auto 0;line-height:1.45;max-width:520px}
+.qglyph{font-family:var(--greek);text-align:center;font-size:82px;line-height:1.15;margin:12px 0 0;letter-spacing:.04em}
+.qglyph.word{font-size:58px}
+.qglyph.ink{color:var(--ink)}
+.meaning{text-align:center;font-style:italic;color:var(--muted);margin:4px 0 16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
+.opt{position:relative;font-family:var(--serif);font-size:16.5px;background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:16px 14px 14px;min-height:54px;cursor:pointer;color:var(--ink);transition:.16s;text-align:center;line-height:1.35}
+.opt:hover:not(:disabled){border-color:var(--gold-soft);background:#fff}
+.opt.glyph{font-family:var(--greek);font-size:36px;line-height:1.25;padding:14px 10px}
+.opt .k{position:absolute;top:6px;left:9px;font-family:var(--sans);font-size:9.5px;letter-spacing:.1em;color:var(--muted);font-style:normal}
+.opt.correct{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.opt:disabled{cursor:default}
+.feedback{text-align:center;margin-top:20px;font-style:italic;color:var(--ink-soft);min-height:26px;line-height:1.5}
+.qfoot{display:flex;justify-content:center;margin-top:16px}
+.answer{display:block;width:100%;font-family:var(--greek);font-size:24px;padding:12px 14px;border:1px solid var(--line-strong);border-radius:3px;background:#fff;text-align:center;color:var(--ink)}
+.answer::placeholder{font-family:var(--serif);font-style:italic;font-size:16px;color:#b5ad9c}
+.answer.ok{border-color:var(--ok);background:var(--ok-bg)}
+.answer.bad{border-color:var(--bad);background:var(--bad-bg)}
+.keys{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.keys .ins{font-family:var(--greek);font-size:18px;text-transform:none;letter-spacing:0;padding:8px 16px}
+.rh{margin-top:16px;text-align:left;background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:12px 16px}
+.rh ul{margin:6px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-soft)}
+.rh li{margin:4px 0;line-height:1.45}
+.result{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:40px 26px 34px}
+.result .big{font-size:60px;line-height:1;color:var(--gold)}
+.result .rsub{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.result .verdict{font-style:italic;color:var(--ink-soft);margin-top:14px}
+.misslist{margin:26px auto 0;max-width:470px;text-align:left;border-top:1px solid var(--line)}
+.misslist > div{display:flex;gap:14px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line)}
+.misslist .g{font-family:var(--greek);font-size:24px;min-width:74px;letter-spacing:.03em}
+.misslist .t{font-size:14.5px;color:var(--ink-soft);font-style:italic;line-height:1.45}
+.misslist .t b{font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--ink);display:block;font-style:normal}
+
+/* ---------- tables, rule cards, chips ---------- */
+.tblwrap{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.tbl{width:100%;min-width:560px;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.tbl th{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:400;padding:12px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px;line-height:1.5}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .gk{font-size:27px;line-height:1.2;white-space:nowrap}
+.tbl .gk.sm{font-size:21px}
+.tbl .gk.forms{white-space:normal;line-height:1.5}
+.tbl .gk.forms i{font-style:normal;display:inline-block;min-width:1.9em}
+.tbl .it{font-style:italic;color:var(--ink-soft)}
+.tbl .mn{font-size:14.5px;color:var(--ink-soft);max-width:300px}
+.tbl .kw{font-family:var(--sans);font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.tbl .cs{font-family:var(--sans);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:18px 20px;box-shadow:var(--shadow)}
+.rule h4{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px;font-weight:400}
+.rule p{margin:0;font-size:15px;line-height:1.5}
+.rule .ex{font-style:italic;color:var(--muted);font-size:14.5px;margin-top:6px;line-height:1.55}
+.rule .ex .gk{font-style:normal;color:var(--ink);font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:8px 13px;font-size:14.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip .gk{font-size:21px;color:var(--ink);margin-right:8px}
+.chip .tl{font-family:var(--sans);letter-spacing:.06em;color:var(--gold);margin-right:6px}
+.chip .gk .lo{color:var(--gold)}
+
+/* ---------- vocabulary ---------- */
+.tbl .rk{font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;color:var(--muted);width:1%;padding-top:17px}
+.tbl.vocab .kw,.tbl.vocab .it,.tbl.vocab .mn{padding-top:16px}
+#vListSeg button{min-width:42px}
+.tbl tr.masked{cursor:pointer}
+.face .big.vword{font-size:clamp(42px,10.5vw,66px);line-height:1.15}
+.face .mid.vmean{font-size:clamp(19px,4.6vw,27px);line-height:1.35}
+.face .bname.vgloss{font-size:14px;line-height:1.5}
+.tiles.words,.tiles.glosses,.tiles.translits{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+.tiles.words .tile,.tiles.glosses .tile,.tiles.translits .tile{aspect-ratio:auto;min-height:60px;padding:10px 8px;text-align:center;line-height:1.3}
+.tiles.words .tile{font-family:var(--greek);font-size:23px}
+.tiles.glosses .tile{font-family:var(--serif);font-size:14.5px;font-style:italic}
+.tiles.translits .tile{font-family:var(--sans);font-size:14px;letter-spacing:.06em}
+
+footer{text-align:center;padding:46px 20px 56px;color:var(--muted);font-size:13px;font-style:italic}
+footer .keys{font-family:var(--sans);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-style:normal;margin-top:12px;color:var(--muted);display:block}
+kbd{font-family:var(--sans);font-size:10px;border:1px solid var(--line-strong);border-bottom-width:2px;border-radius:3px;padding:1px 5px;background:var(--surface);color:var(--ink-soft)}
+
+/* below this width the page fills the screen, so make room for the rails */
+@media (max-width:1100px){ .wrap{padding:0 34px} }
+@media (max-width:640px){
+  body{font-size:16px}
+  .matchGrid{grid-template-columns:1fr;gap:26px}
+  .opts{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(146px,1fr))}
+  .flash{height:330px}
+  .qcard{padding:30px 18px 24px}
+  .card-corners .c{width:32px;height:32px}
+  .topic-btn{padding:12px 12px;font-size:11px}
+}
+@media print{
+  body{background:#fff;background-image:none}
+  .topics,.modes,.toolbar,.spk,footer,.orn,.hint,.intro,.rail{display:none!important}
+  .wrap{padding:0}
+  .card{break-inside:avoid;box-shadow:none}
+  .grid{grid-template-columns:repeat(4,1fr);gap:8px}
+  .veil{filter:none!important}
+  header{padding-block:0 10px}
+}
+/* ============================================================ Old Testament
+   The Greek study sheet's parchment base, with a hint of green: the accent is
+   a sage, the gold stays in the ornaments. Nothing else about the base changes. */
+:root{
+  --gold:#3f5f86;        /* a quiet blue (tekhelet) — accent text, rules, tags */
+  --gold-soft:#a9b9cf;
+  --rose-wash:#eaf0f7;
+  --rose-deep:#2f4766;
+}
+
+/* ================= additions for the marketing study guide (on top of the Greek base) ================= */
+.emblem{display:block;width:66px;height:66px;margin:0 auto 14px;color:var(--gold-soft)}
+.topic-btn{padding:13px 13px}
+.ask{text-align:center;font-style:italic;color:var(--muted);font-size:14.5px;margin:14px auto 0;max-width:620px;line-height:1.5}
+.knowline{text-align:center;margin:0 0 12px}
+.know{display:inline-block;font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:3px 9px;background:var(--surface)}
+.src{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:4px}
+
+/* tables */
+.tbl td.head{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap;vertical-align:top}
+.tbl td ul{margin:0;padding-left:16px}
+.tbl td li{margin:3px 0}
+.tbl .sm{font-size:14px}
+.tbl.n0{min-width:0}
+.tbl td.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+
+/* 2 x 2 grids (buying behavior, value propositions) */
+.matrix{display:grid;grid-template-columns:26px 1fr 1fr;gap:10px;margin:16px 0 4px;align-items:stretch}
+.mx-h{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-align:center;padding-bottom:2px;align-self:end}
+.mx-v{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;align-self:center;justify-self:center}
+.mx-c{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;font-size:14.5px;line-height:1.5;box-shadow:var(--shadow)}
+.mx-c h4{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 6px}
+.mx-c i{display:block;color:var(--muted);margin-top:6px}
+.mx-c .lab{display:none}
+@media (max-width:640px){ .matrix{grid-template-columns:1fr} .mx-h,.mx-v,.mx-corner{display:none} .mx-c .lab{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 6px} }
+.vp{display:grid;grid-template-columns:26px repeat(3,1fr);gap:8px;margin:14px 0 6px}
+.vp .mx-h{align-self:end}
+.vp .cell{border:1px solid var(--line);border-radius:3px;padding:12px 10px;text-align:center;font-family:var(--serif);font-size:15px;line-height:1.35;background:var(--surface)}
+.vp .cell.win{background:var(--ok-bg);border-color:#cbdcd0;color:var(--ok)}
+.vp .cell.lose{background:var(--bad-bg);border-color:#e8c9c4;color:var(--bad)}
+.vp .cell.meh{background:var(--surface-2);color:var(--muted)}
+.vp .cell small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:4px;opacity:.8}
+@media (max-width:640px){ .vp{grid-template-columns:repeat(3,1fr)} .vp .mx-v,.vp .mx-corner{display:none} }
+
+/* steps / flows */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.flow .step{flex:1 1 220px;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:10px 12px;font-size:14px;line-height:1.4;box-shadow:var(--shadow);position:relative}
+.flow .step > b:first-child{display:block;font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+@media (max-width:640px){ .flow .step{flex-basis:100%} }
+.levels{display:grid;gap:8px;margin:12px 0}
+.levels .lv{display:grid;grid-template-columns:150px 1fr;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:12px 14px;box-shadow:var(--shadow);font-size:14.5px;line-height:1.5}
+.levels .lv > b:first-child{font-family:var(--serif);font-weight:400;font-size:17px}
+@media (max-width:640px){ .levels .lv{grid-template-columns:1fr;gap:4px} }
+
+/* notes */
+.secnav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 22px}
+.secnav a{font-family:var(--sans);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:7px 11px;border:1px solid var(--line);border-radius:2px;background:var(--surface)}
+.secnav a:hover{color:var(--gold);border-color:var(--gold-soft)}
+.note-sec{max-width:760px;margin:0 auto 34px}
+.note-sec h2{font-family:var(--serif);font-weight:400;font-size:24px;text-align:center;margin:0 0 4px}
+.note-sec h3{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:22px 0 8px}
+.note-sec p{margin:0 0 8px;font-size:15.5px;line-height:1.6}
+.note-sec ul,.note-sec ol{margin:4px 0 10px;padding-left:20px;font-size:15px;line-height:1.55;color:var(--ink)}
+.note-sec li{margin:4px 0}
+.note-sec .chips{margin:8px 0 12px}
+.quote{margin:12px 0;padding:12px 16px;border-left:2px solid var(--gold-soft);background:var(--surface);font-size:14.5px;line-height:1.55;color:var(--ink-soft);font-style:italic}
+.quote small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.08em;color:var(--muted);font-style:normal;margin-top:5px}
+.boxrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.boxrow.four{grid-template-columns:repeat(4,1fr)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;box-shadow:var(--shadow)}
+.box h4{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.box ul{margin:0;padding-left:18px;font-size:14.5px}
+.box p{margin:0 0 8px;font-size:14.5px;line-height:1.5}
+.point{border-left:3px solid var(--gold-soft);background:var(--rose-wash);padding:13px 18px 13px 20px;margin:0 0 20px;border-radius:0 3px 3px 0}
+.point > b{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:6px}
+.point p{margin:0;font-size:15.5px;line-height:1.65}
+.point p.able{margin-top:8px;font-size:14.5px;color:var(--ink-soft)}
+.point p.able b{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-right:6px}
+.exam-tip{background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:12px 16px;margin:14px 0;font-size:14.5px;line-height:1.55}
+.exam-tip b{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:4px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;margin:12px 0;box-shadow:var(--shadow);font-size:14.5px;line-height:1.55}
+.case b.t{font-family:var(--serif);font-weight:400;font-size:17px;display:block;margin-bottom:4px}
+@media (max-width:900px){ .boxrow.four{grid-template-columns:1fr 1fr} }
+@media (max-width:640px){ .boxrow,.boxrow.four{grid-template-columns:1fr} }
+
+/* quiz extras */
+.opt.tf{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.opts.two{grid-template-columns:1fr 1fr}
+.qtag{display:inline-block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:2px 7px;margin:0 2px 8px}
+.qtag.sec{font-family:var(--serif);font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink-soft);border-color:var(--line-strong);font-style:italic}
+.secch{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.qtag.tier{font-family:var(--sans);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-style:normal}
+.qtag.tier.t2{color:var(--ink);border-color:var(--gold);background:var(--surface-2)}
+.qtag.tier.t1{color:var(--muted);border-color:var(--line-strong)}
+.qtag.tier.t0{color:var(--ink);border-style:dashed;border-color:var(--gold)}
+.tsub{display:block;font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);margin-top:2px;line-height:1.45}
+.setnote{max-width:560px;margin:18px auto 0;font-size:14px;line-height:1.55;color:var(--muted);font-style:italic;text-align:center}
+.fifty{margin:22px auto 0;max-width:560px;text-align:center}
+.fifty .btn{font-size:12px;padding:12px 26px}
+.fifty p{max-width:520px;margin:12px auto 0;font-size:14px;line-height:1.55;color:var(--muted);font-style:italic}
+.orline{margin:26px auto 4px;font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:center}
+.setup{max-width:600px;margin:0 auto;text-align:center}
+.setup .row{margin:12px 0}
+.misslist .g{font-family:var(--serif);font-size:15px;min-width:0;flex:1;letter-spacing:0}
+.misslist > div{flex-direction:column;gap:4px}
+.misslist .t{font-style:normal}
+.misslist .t b{display:inline;font-family:inherit;font-size:inherit;letter-spacing:0;text-transform:none;font-weight:600;color:var(--ink)}
+
+/* text tiles for Match */
+.tiles.text{grid-template-columns:1fr;gap:8px}
+.tiles.text .tile{aspect-ratio:auto;display:block;min-height:48px;padding:11px 14px;font-family:var(--serif);font-size:15px;line-height:1.4;text-align:left}
+.tiles.text.names .tile{font-size:16.5px}
+.flash{height:420px}
+.face .bsound{font-size:15px;line-height:1.55}
+@media (max-width:640px){ .flash{height:440px} }
+
+/* subsections inside a study-guide section */
+.note-sec h3.sub{font-family:var(--serif);font-weight:400;font-style:italic;font-size:20px;letter-spacing:0;text-transform:none;color:var(--ink);margin:30px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+.note-sec .divider + h3.sub{margin-top:0;padding-top:0;border-top:0}
+
+/* guide: the handout */
+.handout{max-width:760px;margin:0 auto 18px;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:34px 40px 26px;text-align:center}
+.handout .hcourse{font-family:var(--sans);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.handout h2{font-family:var(--serif);font-weight:400;font-size:27px;margin:10px 0 2px}
+.handout .hscope{font-style:italic;color:var(--muted);margin:0 0 16px;font-size:15px}
+.handout .hrules{text-align:left;margin:0 auto;padding-left:20px;max-width:600px;font-size:15px;line-height:1.55}
+.handout .hrules li{margin:5px 0}
+.gsub{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.gsub .btn{padding:6px 10px;min-height:30px;font-size:9.5px;letter-spacing:.12em}
+@media (max-width:640px){ .handout{padding:24px 20px 20px} }
+.gprog{max-width:820px;margin:0 auto 22px;text-align:center}
+.gprog .count{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.gprog .bar{height:3px;background:var(--line);margin:8px auto 0;max-width:420px;overflow:hidden;border-radius:2px}
+.gprog .bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.gsec{max-width:820px;margin:0 auto 26px}
+.gsec h2{font-family:var(--serif);font-weight:400;font-size:22px;text-align:center;margin:0 0 4px}
+.gsec .obj{margin:0 0 14px;padding-left:20px;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+.gsec .obj li{margin:3px 0}
+.gitem{display:grid;grid-template-columns:auto 1fr auto;gap:12px 16px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;margin:0 0 8px;box-shadow:var(--shadow)}
+.gitem input{margin-top:5px;width:17px;height:17px;accent-color:var(--gold);cursor:pointer}
+.gitem .gt{font-family:var(--serif);font-size:18px;line-height:1.3}
+.gitem .gt .nb{font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:1px 6px;margin-left:8px;vertical-align:middle}
+.gitem .gs{font-size:14.5px;color:var(--ink-soft);margin-top:6px;line-height:1.5}
+.gitem.ok{background:var(--surface-2)}
+.gitem.ok .gt{color:var(--muted)}
+.gitem .btn{white-space:nowrap}
+.flashhit{outline:2px solid var(--gold);outline-offset:3px;transition:outline-color 1.2s}
+@media (max-width:640px){ .gtop{grid-template-columns:1fr} .gitem{grid-template-columns:auto 1fr} .gitem .btn{grid-column:2;justify-self:start} }
+
+@media print{
+  .secnav,.gitem .btn,.gitem input,.gprog .bar,.emblem{display:none!important}
+  .gitem{grid-template-columns:1fr;box-shadow:none;break-inside:avoid;padding:8px 10px}
+  .gitem.ok{background:none}
+}
+
+/* ---- green highlighting, the point of this page's colour ---- */
+mark,.hl{background:var(--rose-wash);color:inherit;padding:.08em .28em;border-radius:2px;box-shadow:0 0 0 1px rgba(85,122,85,.16)}
+.exam-tip{background:var(--rose-wash);border-color:var(--gold-soft)}
+.case{border-color:var(--gold-soft)}
+.quote{background:var(--rose-wash)}
+.gitem.ok{background:var(--rose-wash)}
+
+/* the gold stays on the ornaments, so the green reads as a hint, not a theme */
+.orn,.rail{color:#c6a469}
+header .eyebrow{color:#9a7a44}
+
+/* when an option bar wraps on a phone, every row fills the width */
+.seg{justify-content:center}
+.seg button{flex:1 1 auto;border-bottom:1px solid var(--line);margin-bottom:-1px}
+
+/* bold words inside a list in the tip box stay words, not labels */
+.exam-tip li b{display:inline;font-family:inherit;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;font-weight:600;margin:0}
+
+/* king lists: coregency rows are quieter */
+.tbl tr.co td{color:var(--muted);font-size:.92em}
+
+/* ---- the midterm tab ---- */
+.mst{border:1px solid var(--line);border-radius:3px;background:var(--surface);margin:8px 0}
+.mst[open]{border-color:var(--gold-soft)}
+.mst summary{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer;list-style:none;font-size:15.5px;line-height:1.5}
+.mst summary::-webkit-details-marker{display:none}
+.mnum{flex:0 0 auto;min-width:26px;font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;text-align:center;padding:2px 4px;margin-top:2px}
+.mtxt{flex:1 1 auto}
+.mbk{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+.mbody{padding:2px 16px 14px 52px;border-top:1px solid var(--line)}
+.mbody h4{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:14px 0 6px}
+.mbody ul{margin:0;padding-left:18px} .mbody li{margin:5px 0;font-size:15px;line-height:1.55} .mbody p{margin:0;font-size:15px;line-height:1.6}
+.mnote{font-style:italic;color:var(--ink-soft);margin-top:10px!important}
+.mses{font-style:italic;color:var(--ink-soft);margin:0 0 8px}
+.mfind{font-size:14.5px;line-height:1.6;background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:10px 14px}
+.mfind b{display:block;font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.mown{color:var(--ink-soft);font-style:italic;font-size:13px}
+.tbl tr.mkey td{font-weight:600}
+.blist{list-style:none;margin:0;padding:0}
+.bline{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.9}
+.blank{display:inline-block;min-width:74px;padding:0 8px;margin:0 2px;border:0;border-bottom:1.5px solid var(--gold);background:var(--rose-wash);font:inherit;color:var(--ink);cursor:pointer;border-radius:2px 2px 0 0;line-height:1.5}
+.blank.on{background:transparent;font-weight:600;min-width:0}
+@media (max-width:560px){ .mbody{padding-left:16px} .mst summary{font-size:15px} .blank{min-width:56px} }
+.mqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.mqgrid .btn{width:100%;text-align:center}
+.mqn{display:inline-block;margin-left:6px;font-size:10px;color:var(--gold);border:1px solid var(--gold-soft);border-radius:8px;padding:0 6px}
+/* ================= the study-guide app (same look on every page; the theme file sets the accent) ================= */
+section[hidden],.panel[hidden],[hidden]{display:none !important}
+.lead-in{font-style:italic;color:var(--muted);margin:0 0 10px}
+.ga-sec{max-width:760px;margin:0 auto 34px}
+.ga-sec h2{font-family:var(--serif);font-weight:400;font-size:25px;text-align:center;margin:0 0 4px;line-height:1.25}
+.ga-sec h3{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:24px 0 8px}
+.ga-sec p{margin:0 0 8px;font-size:15.5px;line-height:1.6}
+.ga-sec ul,.ga-sec ol{margin:4px 0 10px;padding-left:20px;font-size:15px;line-height:1.55}
+.ga-sec li{margin:4px 0}
+.ga-box{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;box-shadow:var(--shadow);margin:0 0 12px}
+.ga-box h4{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 8px;line-height:1.5}
+.ga-box h4 span{letter-spacing:.08em;color:var(--muted)}
+.ga-box p{margin:0 0 6px;font-size:15.5px;line-height:1.55}
+.ga-box p:last-child{margin-bottom:0}
+.ga-box p.ex{color:var(--ink-soft);font-size:14.5px}
+.ga-box.flag{background:var(--surface-2);border-style:dashed}
+.ga-box.flag h4{color:var(--muted)}
+.ga-tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-size:15px;margin:0 0 12px}
+.ga-tbl td,.ga-tbl th{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top;text-align:left;line-height:1.5}
+.ga-tbl tr:last-child td{border-bottom:0}
+.ga-tbl th{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);background:var(--surface-2)}
+.ga-tbl td.k{font-weight:600;width:34%}
+.ga-tbl td.he,.ga-tbl .he{font-size:22px}
+@media (max-width:560px){ .ga-tbl td.k{width:auto} .ga-tbl td,.ga-tbl th{padding:8px 9px;font-size:14.5px} }
+details.ga-rv{background:var(--surface);border:1px solid var(--line);border-radius:3px;margin:0 0 8px;box-shadow:var(--shadow)}
+details.ga-rv summary{cursor:pointer;list-style:none;padding:12px 16px 12px 34px;text-indent:-18px;font-family:var(--serif);font-size:16px;line-height:1.4}
+details.ga-rv summary::-webkit-details-marker{display:none}
+details.ga-rv summary::before{content:"\25B8";font-size:11px;color:var(--gold);display:inline-block;width:18px;text-indent:0;transition:transform .2s}
+details.ga-rv[open] summary::before{transform:rotate(90deg)}
+details.ga-rv .ga-a{padding:0 18px 14px 34px;font-size:15px;line-height:1.6}
+details.ga-rv .ga-a ol{padding:0 0 0 22px;margin:0 0 8px}
+details.ga-rv .ga-a li.ok{font-weight:600;color:var(--ok)}
+.ga-pick{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:0 auto 18px;max-width:760px}
+.ga-pick select{font-family:var(--serif);font-size:16px;padding:9px 12px;min-height:42px;border:1px solid var(--line-strong);border-radius:2px;background:var(--surface);color:var(--ink);max-width:100%}
+.ga-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:760px;margin:6px auto 0}
+.ga-count{text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.qset{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;margin:0 auto 16px;max-width:820px}
+.qset .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.qset .label,.label{font-family:var(--sans);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.qset select{font-family:var(--serif);font-size:15px;padding:8px 10px;min-height:40px;border:1px solid var(--line-strong);border-radius:2px;background:var(--surface);color:var(--ink);max-width:280px}
+.seg{justify-content:center}
+.seg button{flex:1 1 auto;border-bottom:1px solid var(--line);margin-bottom:-1px}
+.ga-go{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 6px}
+.ga-cover .cv{filter:blur(6px);cursor:pointer;transition:filter .2s}
+.ga-cover .cv.show{filter:none}
+.he{font-family:"SBL Hebrew","Ezra SIL","Times New Roman","Arial Hebrew","David",serif;direction:rtl;unicode-bidi:isolate;font-size:1.25em;line-height:1.3}
+.big.he{font-size:clamp(48px,12vw,84px)}
+.mid.he{font-size:clamp(34px,8vw,52px)}
+.qtext .he{font-size:1.5em}
+.opt .he{font-size:1.35em}
+mark{background:linear-gradient(transparent 58%, rgba(198,164,105,.42) 58%, rgba(198,164,105,.42) 92%, transparent 92%);color:inherit;padding:0 .08em}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+  <symbol id="flourish" viewBox="0 0 320 44">
+    <g id="flh" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+      <path d="M160 22 C132 22 110 6 80 14 C60 19 48 30 30 24"/>
+      <path d="M30 24 c-7-3-14 2-12 8 c2 5 9 5 10 0 c0.6-3-2-5-4.5-4"/>
+      <path d="M158 30 C130 34 114 24 88 28 C74 30 66 37 54 36" stroke-width=".8" opacity=".75"/>
+      <path d="M54 36 c-5-1-9 3-7 7 c2 3 6 2 6-1" stroke-width=".8" opacity=".75"/>
+      <path d="M104 15 c3-10 12-15 22-13 c-4 7-12 12-22 13z" fill="currentColor" stroke="none" opacity=".9"/>
+      <path d="M130 19 c3 8 11 13 20 11 c-3-6-10-11-20-11z" fill="currentColor" stroke="none" opacity=".75"/>
+      <path d="M70 18 c2-7 9-10 15-8 c-3 5-8 8-15 8z" fill="currentColor" stroke="none" opacity=".7"/>
+    </g>
+    <use href="#flh" transform="matrix(-1 0 0 1 320 0)"/>
+    <path d="M160 16 l6 6-6 6-6-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="corner" viewBox="0 0 60 60">
+    <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M4 58 V26 C4 12 12 4 26 4 H58"/>
+      <path d="M12 52 V30 C12 20 20 12 30 12 H52" stroke-width=".7" opacity=".7"/>
+      <path d="M26 4 c-9 4-12 15-3 19 c6 3 11-3 8-7 c-2-3-7-1-5 2"/>
+    </g>
+    <path d="M28 20 c6-3 12-1 14 6 c-6 1-11-1-14-6z" fill="currentColor" opacity=".8"/>
+    <path d="M8 8 l4 4-4 4-4-4z" fill="currentColor"/>
+  </symbol>
+  <!-- masthead seal: the letter Alef -->
+  <symbol id="emblem" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="59" fill="none" stroke="currentColor" stroke-width=".5" opacity=".35"/>
+    <circle cx="60" cy="60" r="56.5" fill="none" stroke="currentColor" stroke-width=".9" opacity=".55"/>
+    <circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" stroke-width=".7" opacity=".5"/>
+    <text x="60" y="79" text-anchor="middle" font-size="58" font-family="Times New Roman, serif" fill="currentColor">א</text>
+    <g stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity=".6"><path d="M60 1v7M60 112v7M1 60h7M112 60h7"/></g>
+  </symbol>
+</svg>
+
+<div class="rail left" aria-hidden="true">
+  <span class="stem"></span>
+  <span class="bead top"></span>
+  <svg class="vine" viewBox="0 0 44 320" aria-hidden="true"><g transform="translate(44,0) rotate(90)"><use href="#flourish" width="320" height="44"/></g></svg>
+  <span class="bead bot"></span>
+  <span class="stem"></span>
+</div>
+<div class="rail right" aria-hidden="true">
+  <span class="stem"></span>
+  <span class="bead top"></span>
+  <svg class="vine" viewBox="0 0 44 320" aria-hidden="true"><g transform="translate(44,0) rotate(90)"><use href="#flourish" width="320" height="44"/></g></svg>
+  <span class="bead bot"></span>
+  <span class="stem"></span>
+</div>
+
+<div class="wrap">
+  <header>
+    <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true"><use href="#emblem"/></svg>
+    <p class="eyebrow">Introduction to Biblical Languages</p>
+    <h1>Hebrew Exam</h1>
+    <p class="sub">Vowels, Shewa, final forms, begadkephat &middot; transliteration &middot; nouns, prepositions, adjectives, pronouns, word order, verbs &middot; the 60 words</p>
+    <svg class="orn" viewBox="0 0 320 44" aria-hidden="true"><use href="#flourish"/></svg>
+  </header>
+  <nav class="topics" role="tablist" aria-label="Sections"></nav>
+  <main></main>
+  <footer>
+    <p>Built from the professor&rsquo;s Hebrew exam study guide, your alphabet handout (<i>Basics of Biblical Hebrew</i>, chapters 1&ndash;3) and your 60-word vocabulary list.</p>
+    <span class="keys">Flashcards <kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>Space</kbd> &nbsp;&middot;&nbsp; Quizzes <kbd>1</kbd>&ndash;<kbd>4</kbd> <kbd>Enter</kbd></span>
+  </footer>
+</div>
+<script>
+(function(){
+"use strict";
+/* ================================================================ Hebrew data, copied unchanged from the Greek site (greek-alphabet, Hebrew tab, 21-oct):
+   Basics of Biblical Hebrew ch. 1-3 handout and the class vocabulary list (60 words). */
+var HLETTERS = [
+ {n:1,  g:"א", name:"Alef",   sound:"silent",          tr:"ʾ"},
+ {n:2,  g:"ב", name:"Bet",    sound:"b as in boy",     tr:"b", bgdkpt:true},
+ {n:3,  g:"ג", name:"Gimel",  sound:"g as in God",     tr:"g", bgdkpt:true},
+ {n:4,  g:"ד", name:"Dalet",  sound:"d as in day",     tr:"d", bgdkpt:true},
+ {n:5,  g:"ה", name:"He",     sound:"h as in hay",     tr:"h"},
+ {n:6,  g:"ו", name:"Waw",    sound:"w as in way",     tr:"w"},
+ {n:7,  g:"ז", name:"Zayin",  sound:"z as in Zion",    tr:"z"},
+ {n:8,  g:"ח", name:"Ḥet",    sound:"ch as in Bach",   tr:"ḥ"},
+ {n:9,  g:"ט", name:"Ṭet",    sound:"t as in toy",     tr:"ṭ"},
+ {n:10, g:"י", name:"Yod",    sound:"y as in yes",     tr:"y"},
+ {n:11, g:"כ", name:"Kaf",    sound:"k as in king",    tr:"k", bgdkpt:true, fin:"ך"},
+ {n:12, g:"ל", name:"Lamed",  sound:"l as in lion",    tr:"l"},
+ {n:13, g:"מ", name:"Mem",    sound:"m as in mother",  tr:"m", fin:"ם"},
+ {n:14, g:"נ", name:"Nun",    sound:"n as in now",     tr:"n", fin:"ן"},
+ {n:15, g:"ס", name:"Samek",  sound:"s as in sin",     tr:"s"},
+ {n:16, g:"ע", name:"Ayin",   sound:"silent",          tr:"ʿ"},
+ {n:17, g:"פ", name:"Pe",     sound:"p as in pastor",  tr:"p", bgdkpt:true, fin:"ף"},
+ {n:18, g:"צ", name:"Tsade",  sound:"ts as in boots",  tr:"ṣ", fin:"ץ"},
+ {n:19, g:"ק", name:"Qof",    sound:"k as in king",    tr:"q"},
+ {n:20, g:"ר", name:"Resh",   sound:"r as in run",     tr:"r"},
+ {n:21, g:"שׂ", name:"Sin",   sound:"s as in sin",     tr:"ś"},
+ {n:22, g:"שׁ", name:"Shin",  sound:"sh as in ship",   tr:"š"},
+ {n:23, g:"ת", name:"Taw",    sound:"t as in toy",     tr:"t", bgdkpt:true}
+];
+/* the handout's ten look-alike groups and three sound-alike pairs (by letter name) */
+var HLOOK = [["Bet","Kaf"],["Gimel","Nun"],["He","Ḥet","Taw"],["Sin","Shin"],["final Mem","Samek"],["Dalet","Resh"],["Tsade","Ayin"],["Waw","Zayin"],["Waw","final Nun"],["final Kaf","final Nun"]];
+var HSOUND_ALIKE = [["Ṭet","Taw with daghesh lene"],["Qof","Kaf with daghesh lene"],["Samek","Sin"]];
+var HFINALS = [
+ {name:"Kaf",   reg:"כ", fin:"ך", ex:"דר<b>ך</b>", tr:"drk",  mean:"road, way"},
+ {name:"Mem",   reg:"מ", fin:"ם", ex:"ע<b>ם</b>",  tr:"ʿm",   mean:"nation, people"},
+ {name:"Nun",   reg:"נ", fin:"ן", ex:"זק<b>ן</b>", tr:"zqn",  mean:"old man, elder"},
+ {name:"Pe",    reg:"פ", fin:"ף", ex:"כס<b>ף</b>", tr:"ksp",  mean:"money, silver"},
+ {name:"Tsade", reg:"צ", fin:"ץ", ex:"אר<b>ץ</b>", tr:"ʾrṣ",  mean:"earth, land"}
+];
+var HBGDKPT = [
+ {name:"Bet",   g:"ב", hard:"b as in boy",    htr:"b", soft:"v as in vine",        str:"ḇ"},
+ {name:"Gimel", g:"ג", hard:"g as in God",    htr:"g", soft:"gh as in aghast",     str:"ḡ"},
+ {name:"Dalet", g:"ד", hard:"d as in day",    htr:"d", soft:"dh as in the",        str:"ḏ"},
+ {name:"Kaf",   g:"כ", hard:"k as in king",   htr:"k", soft:"ch as in Bach",       str:"ḵ"},
+ {name:"Pe",    g:"פ", hard:"p as in pastor", htr:"p", soft:"ph as in alphabet",   str:"p̄"},
+ {name:"Taw",   g:"ת", hard:"t as in toy",    htr:"t", soft:"th as in thin",       str:"ṯ"}
+];
+/* every vowel shown on בּ, as on the handout's charts */
+var HVOWELS = [
+ {name:"Pathach",       g:"בַּ",  cls:"short",        type:"a", sound:"a as in bat",     tr:"a"},
+ {name:"Seghol",        g:"בֶּ",  cls:"short",        type:"e", sound:"e as in better",  tr:"e"},
+ {name:"Hireq",         g:"בִּ",  cls:"short",        type:"i", sound:"i as in bitter",  tr:"i"},
+ {name:"Qamets Hatuf",  g:"בָּ",  cls:"short",        type:"o", sound:"o as in bottle",  tr:"o", twin:"Qamets"},
+ {name:"Qibbuts",       g:"בֻּ",  cls:"short",        type:"u", sound:"u as in ruler",   tr:"u"},
+ {name:"Qamets",        g:"בָּ",  cls:"changeable",   type:"a", sound:"a as in father",  tr:"ā", twin:"Qamets Hatuf"},
+ {name:"Tsere",         g:"בֵּ",  cls:"changeable",   type:"e", sound:"e as in they",    tr:"ē"},
+ {name:"Holem",         g:"בֹּ",  cls:"changeable",   type:"o", sound:"o as in role",    tr:"ō"},
+ {name:"Qamets Yod",    g:"בָּי", cls:"unchangeable", type:"a", sound:"ou as in bought", tr:"â"},
+ {name:"Tsere Yod",     g:"בֵּי", cls:"unchangeable", type:"e", sound:"e as in they",    tr:"ê"},
+ {name:"Seghol Yod",    g:"בֶּי", cls:"unchangeable", type:"e", sound:"e as in better",  tr:"ê"},
+ {name:"Hireq Yod",     g:"בִּי", cls:"unchangeable", type:"i", sound:"i as in machine", tr:"î"},
+ {name:"Holem Waw",     g:"בּוֹ", cls:"unchangeable", type:"o", sound:"o as in role",    tr:"ô"},
+ {name:"Shureq",        g:"בּוּ", cls:"unchangeable", type:"u", sound:"u as in ruler",   tr:"û"},
+ {name:"Hateph Pathach",g:"בֲּ",  cls:"reduced",      type:"a", sound:"a as in amuse",   tr:"ă"},
+ {name:"Hateph Seghol", g:"בֱּ",  cls:"reduced",      type:"e", sound:"a as in amuse",   tr:"ĕ"},
+ {name:"Hateph Qamets", g:"בֳּ",  cls:"reduced",      type:"o", sound:"a as in amuse",   tr:"ŏ"}
+];
+var HVCLASS = {short:"Short", changeable:"Changeable long", unchangeable:"Unchangeable long", reduced:"Reduced (hateph)"};
+var HDEFECTIVE = [
+ {from:"Holem Waw", to:"Holem",   full:"שׁוֹפָר", def:"שֹׁפָר", mean:"ram’s horn"},
+ {from:"Shureq",    to:"Qibbuts", full:"מַדּוּעַ", def:"מַדֻּעַ", mean:"why?"},
+ {from:"Hireq Yod", to:"Hireq",   full:"דָּוִיד", def:"דָּוִד", mean:"David"}
+];
+var HVOCAB = [
+ {l:1,h:"וְ",pos:"conjunction",g:"and, but, now"},
+ {l:1,h:"הַ",pos:"article",g:"the"},
+ {l:1,h:"לְ",pos:"preposition",g:"to, for"},
+ {l:1,h:"בְּ",pos:"preposition",g:"in, with, by"},
+ {l:1,h:"כֹּל",pos:"adjective",g:"all, every"},
+ {l:1,h:"לֹא",pos:"negative particle",g:"no, not"},
+ {l:1,h:"יהוה",pos:"proper noun",g:"LORD"},
+ {l:1,h:"אֱלֹהִים",pos:"masculine noun",g:"God, gods"},
+ {l:1,h:"אָדוֹן",pos:"masculine noun",g:"Lord"},
+ {l:1,h:"שָׁלוֹם",pos:"masculine noun",g:"peace"},
+ {l:2,h:"אֵת",pos:"particle",g:"sign of the accusative"},
+ {l:2,h:"בֵּן",pos:"masculine noun",g:"son"},
+ {l:2,h:"מֶלֶךְ",pos:"masculine noun",g:"king"},
+ {l:2,h:"אֶרֶץ",pos:"feminine noun",g:"land, earth"},
+ {l:2,h:"יוֹם",pos:"masculine noun",g:"day"},
+ {l:2,h:"בַּיִת",pos:"masculine noun",g:"house"},
+ {l:2,h:"עַם",pos:"masculine noun",g:"people, nation"},
+ {l:2,h:"הוּא",pos:"pronoun",g:"he"},
+ {l:2,h:"הִיא",pos:"pronoun",g:"she"},
+ {l:2,h:"מִי",pos:"pronoun",g:"who?"},
+ {l:3,h:"אָמַר",pos:"verb",g:"to say"},
+ {l:3,h:"הָיָה",pos:"verb",g:"to be"},
+ {l:3,h:"נָתַן",pos:"verb",g:"to give"},
+ {l:3,h:"הָלַךְ",pos:"verb",g:"to walk"},
+ {l:3,h:"שָׁמַע",pos:"verb",g:"to hear"},
+ {l:3,h:"שׁוּב",pos:"verb",g:"to return, repent"},
+ {l:3,h:"יָדַע",pos:"verb",g:"to know"},
+ {l:3,h:"בָּרַךְ",pos:"verb",g:"to bless"},
+ {l:3,h:"אָהַב",pos:"verb",g:"to love"},
+ {l:3,h:"בָּרָא",pos:"verb",g:"to create"},
+ {l:4,h:"יָד",pos:"feminine noun",g:"hand"},
+ {l:4,h:"אֶחָד",pos:"adjective",g:"one"},
+ {l:4,h:"טוֹב",pos:"adjective",g:"good, beautiful"},
+ {l:4,h:"רַע",pos:"adjective",g:"evil"},
+ {l:4,h:"צַדִּיק",pos:"adjective",g:"righteous"},
+ {l:4,h:"גִּבּוֹר",pos:"adjective",g:"mighty"},
+ {l:4,h:"הָלַל",pos:"verb (piel)",g:"to praise"},
+ {l:4,h:"קָדוֹשׁ",pos:"adjective",g:"holy"},
+ {l:4,h:"חֵן",pos:"masculine noun",g:"grace"},
+ {l:4,h:"שַׁבָּת",pos:"noun (both genders)",g:"Sabbath, day of rest"},
+ {l:5,h:"אִישׁ",pos:"masculine noun",g:"man, husband"},
+ {l:5,h:"דָּבָר",pos:"masculine noun",g:"word"},
+ {l:5,h:"אָב",pos:"masculine noun",g:"father"},
+ {l:5,h:"עֶבֶד",pos:"masculine noun",g:"servant"},
+ {l:5,h:"אִשָּׁה",pos:"feminine noun",g:"woman, wife"},
+ {l:5,h:"דֶּרֶךְ",pos:"masculine or feminine noun",g:"way"},
+ {l:5,h:"לֵב",pos:"masculine noun",g:"heart"},
+ {l:5,h:"גּוֹי",pos:"masculine noun",g:"nation, Gentile"},
+ {l:5,h:"אָדָם",pos:"masculine noun",g:"man, humankind"},
+ {l:5,h:"צָבָא",pos:"masculine noun",g:"army"},
+ {l:6,h:"שָׁמַיִם",pos:"masculine noun",g:"heavens"},
+ {l:6,h:"רוּחַ",pos:"feminine noun",g:"spirit, breath, wind"},
+ {l:6,h:"נָבִיא",pos:"masculine noun",g:"prophet"},
+ {l:6,h:"בְּרִית",pos:"feminine noun",g:"covenant"},
+ {l:6,h:"חֶסֶד",pos:"masculine noun",g:"loyal love, lovingkindness"},
+ {l:6,h:"תּוֹרָה",pos:"feminine noun",g:"law"},
+ {l:6,h:"כָּבוֹד",pos:"masculine noun",g:"glory"},
+ {l:6,h:"מִצְוָה",pos:"feminine noun",g:"commandment"},
+ {l:6,h:"חָכְמָה",pos:"feminine noun",g:"wisdom"},
+ {l:6,h:"כְּתוּבִים",pos:"masculine noun",g:"writings"}
+];
+
+/* ================================================================ Hebrew Exam
+   Source: the professor's "Introduction to Biblical Languages · Hebrew Exam: Study Guide" (2-dec):
+   I. overview (textbook 10, vocabulary, transliteration, grammar, pronunciation 10); II. alphabet and
+   transliteration (short vs long vowels, vocal vs silent Shewa, final forms, begadkephat and daghesh);
+   III. grammar (construct/absolute, prepositions, adjectives, pronouns, word order, verbs).
+   Letters, vowels and the 60 words come from her handouts (02a-hebdata.js, copied from the Greek site).
+   Grammar examples are short, well-known verses or words from her list.                          */
+var APP = {id:"heb"};
+function he(s){ return '<span class="he" lang="he">'+s+'</span>'; }
+
+/* transliteration of the 60 words, in the handout's system (Basics of Biblical Hebrew) */
+var HTR = {"וְ":"wə","הַ":"ha","לְ":"lə","בְּ":"bə","כֹּל":"kōl","לֹא":"lōʾ","יהוה":"YHWH","אֱלֹהִים":"ʾĕlōhîm","אָדוֹן":"ʾādôn","שָׁלוֹם":"šālôm",
+ "אֵת":"ʾēt","בֵּן":"bēn","מֶלֶךְ":"meleḵ","אֶרֶץ":"ʾereṣ","יוֹם":"yôm","בַּיִת":"bayit","עַם":"ʿam","הוּא":"hûʾ","הִיא":"hîʾ","מִי":"mî",
+ "אָמַר":"ʾāmar","הָיָה":"hāyâ","נָתַן":"nātan","הָלַךְ":"hālaḵ","שָׁמַע":"šāmaʿ","שׁוּב":"šûḇ","יָדַע":"yādaʿ","בָּרַךְ":"bāraḵ","אָהַב":"ʾāhaḇ","בָּרָא":"bārāʾ",
+ "יָד":"yād","אֶחָד":"ʾeḥād","טוֹב":"ṭôḇ","רַע":"raʿ","צַדִּיק":"ṣaddîq","גִּבּוֹר":"gibbôr","הָלַל":"hālal","קָדוֹשׁ":"qādôš","חֵן":"ḥēn","שַׁבָּת":"šabbāt",
+ "אִישׁ":"ʾîš","דָּבָר":"dāḇār","אָב":"ʾāḇ","עֶבֶד":"ʿeḇed","אִשָּׁה":"ʾiššâ","דֶּרֶךְ":"dereḵ","לֵב":"lēḇ","גּוֹי":"gôy","אָדָם":"ʾādām","צָבָא":"ṣāḇāʾ",
+ "שָׁמַיִם":"šāmayim","רוּחַ":"rûaḥ","נָבִיא":"nāḇîʾ","בְּרִית":"bərît","חֶסֶד":"ḥesed","תּוֹרָה":"tôrâ","כָּבוֹד":"kāḇôd","מִצְוָה":"miṣwâ","חָכְמָה":"ḥoḵmâ","כְּתוּבִים":"kətûḇîm"};
+
+APP.intros = {
+  start:"The Hebrew exam: vocabulary, transliteration and grammar, plus the textbook reading and the pronunciation part. Start with the one-page version below.",
+  guide:"His study guide, one item at a time, in his order: the alphabet and transliteration review, then the grammar review. Every rule has a short answer and an example.",
+  practice:"Questions on every part of his guide. Kinds include the 60 vocabulary words and transliteration.",
+  words:"Your 60 words (lists 1&ndash;6). Front: the Hebrew. Back: the meaning and the transliteration. Space flips, arrows move."
+};
+
+APP.start = {
+  intro:"What the exam has, and the facts most likely to be asked, on one page.",
+  tables:[
+    {h:"What is on the exam", rows:[
+      ["Textbook", "Finish reading the textbook &mdash; <b>10 points</b>."],
+      ["Vocabulary", "Your 60 words, lists 1&ndash;6 (the <b>Words</b> tab)."],
+      ["Transliteration", "Hebrew letters and vowels into English letters."],
+      ["Grammar", "Nouns, prepositions, adjectives, pronouns, word order, verbs."],
+      ["Pronunciation", "Counts toward the exam &mdash; <b>10 points</b>. Read the words aloud as you study them."]
+    ]},
+    {h:"The facts to know cold", rows:[
+      ["Short vowels", "Pathach "+he("בַּ")+", Seghol "+he("בֶּ")+", Hireq "+he("בִּ")+", Qamets Hatuf "+he("בָּ")+", Qibbuts "+he("בֻּ")],
+      ["Long vowels", "Changeable: Qamets "+he("בָּ")+", Tsere "+he("בֵּ")+", Holem "+he("בֹּ")+". Unchangeably long = written with a vowel letter: "+he("בִּי")+" "+he("בֵּי")+" "+he("בּוֹ")+" "+he("בּוּ")],
+      ["Vocal Shewa", "Under the first letter of a word &middot; the second of two Shewas &middot; under a letter with daghesh forte &middot; after a long vowel. Written <b>ə</b>."],
+      ["Silent Shewa", "At the end of a word &middot; the first of two Shewas &middot; after a short vowel. Written as nothing."],
+      ["Final forms", he("ך ם ן ף ץ")+" &mdash; Kaf, Mem, Nun, Pe, Tsade. Only at the end of a word; same sound."],
+      ["Begadkephat", he("ב ג ד כ פ ת")+" &mdash; with daghesh lene = hard (b g d k p t); without = soft (v gh dh ch ph th)."],
+      ["Lene vs. forte", "Same dot. <b>Lene</b>: only in begadkephat, with no vowel right before it. <b>Forte</b>: doubles the letter, with a vowel right before it."],
+      ["Construct", "The &ldquo;of&rdquo; noun: comes first, never takes the article. "+he("דְּבַר יהוה")+" = the word of the LORD."],
+      ["Adjective", "a-n-a-adj = attributive (&ldquo;the good king&rdquo;). a-n adj or adj a-n = predicate (&ldquo;the king is good&rdquo;)."],
+      ["Suffixes", "On a noun = possession (&ldquo;my, his&rdquo;). On a verb = direct object (&ldquo;me, him&rdquo;)."],
+      ["Word order", "<b>V-S-DO-M</b>: verb, subject, direct object, modifier."],
+      ["Verbs", "Perfect = completed action. Imperfect = continuous (incomplete) action. Person 1, 2, 3; masculine, feminine or common; singular or plural."],
+      ["Volitional", "Imperative = 2nd person. Jussive = 3rd person. Cohortative = 1st person."]
+    ]}
+  ],
+  go:[["Quick 15 &middot; everything","all/15/all"],["Vocabulary &middot; 25","all/25/vocab"],["Transliteration &middot; 10","all/10/translit"],["Open the study guide","open:overview"]]
+};
+
+/* vowel chart rows from the handout data */
+function vowelRows(cls){ return HVOWELS.filter(function(v){ return v.cls === cls; }).map(function(v){ return [he(v.g), v.name, v.sound, "<b>"+v.tr+"</b>"]; }); }
+function vtable(cls){ return '<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Mark</th><th>Name</th><th>Sound</th><th>Written</th></tr></thead><tbody>'+
+  vowelRows(cls).map(function(r){ return '<tr><td class="he">'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td></tr>'; }).join("")+'</tbody></table></div>'; }
+
+APP.sections = [
+{id:"overview", nav:"I. Exam overview", title:"I. Exam overview",
+ intro:"Five parts. Two of them carry a fixed 10 points each.",
+ concepts:[
+  {h:"A. Finish reading the textbook", p:"10 points", a:"Points for reading the whole textbook. Finish the chapters you have not read yet.", ex:"If you have read 8 of 10 chapters, the last two are worth finishing before the exam."},
+  {h:"B. Vocabulary", a:"Your 60 words, lists 1&ndash;6. Learn them both ways: Hebrew &rarr; English and English &rarr; Hebrew.", ex:he("בְּרִית")+" = covenant; "+he("חֶסֶד")+" = loyal love, lovingkindness."},
+  {h:"C. Transliteration", a:"Write each Hebrew letter and vowel with its English letter: long vowels with a mark (ā, ē, ō), unchangeably long with a hat (â, ê, î, ô, û), soft begadkephat with a line (ḇ, ḵ).", ex:he("דָּבָר")+" &rarr; dāḇār; "+he("תּוֹרָה")+" &rarr; tôrâ."},
+  {h:"D. Grammar section", a:"Section III of his guide: nouns, prepositions, adjectives, pronouns, word order and verbs.", ex:"&ldquo;Is "+he("הַמֶּלֶךְ טוֹב")+" attributive or predicate?&rdquo; (predicate: the king is good)."},
+  {h:"E. Pronunciation", p:"10 points", a:"Part of the exam score. Say every word aloud while you study it: the sounds are in the letter and vowel charts.", ex:he("שָׁלוֹם")+" is said shah-LOHM."}
+ ]},
+{id:"vowels", nav:"II.A Short vs. long vowels", title:"II.A &middot; Short vowels vs. long and unchangeably long vowels",
+ intro:"Every vowel is shown on "+he("בּ")+", as on your handout. Learn the class of each one: short, changeable long, unchangeably long, or reduced.",
+ html:'<h3>Short</h3>'+vtable("short")+'<h3>Changeable long</h3>'+vtable("changeable")+'<h3>Unchangeably long (a vowel letter is written)</h3>'+vtable("unchangeable")+'<h3>Reduced (hateph)</h3>'+vtable("reduced"),
+ concepts:[
+  {h:"How to tell short from long", a:"Short vowels have no mark in transliteration (a, e, i, o, u). Changeable long vowels get a line (ā, ē, ō). Unchangeably long vowels are written with a vowel letter (י or ו) and get a hat (â, ê, î, ô, û).", ex:he("שָׁלוֹם")+" šālôm: Qamets = ā (changeable long), Holem Waw = ô (unchangeably long)."},
+  {h:"Qamets and Qamets Hatuf look the same", a:"Both are "+he("ָ")+". Qamets is long (ā); Qamets Hatuf is short (o). Qamets Hatuf stands in a closed syllable without the accent.", ex:he("חָכְמָה")+" ḥoḵmâ (wisdom): the first "+he("ָ")+" is Qamets Hatuf, because the syllable "+he("חָכְ")+" is closed and unaccented."},
+  {h:"Defective writing", a:"An unchangeably long vowel can be written without its vowel letter. It is still long.", ex:HDEFECTIVE.map(function(d){ return he(d.full)+" &rarr; "+he(d.def)+" ("+d.mean+")"; }).join("; ")+"."}
+ ]},
+{id:"shewa", nav:"II.B Vocal vs. silent Shewa", title:"II.B &middot; Vocal vs. silent Shewa",
+ intro:"Shewa "+he("בְ")+" is either vocal (a quick &ldquo;uh&rdquo;, written ə) or silent (written as nothing). Ask the questions below in order.",
+ html:'<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Shewa is VOCAL when it is&hellip;</th><th>Example</th></tr></thead><tbody>'+
+   '<tr><td>under the first letter of a word</td><td>'+he("בְּרִית")+' bərît</td></tr>'+
+   '<tr><td>the second of two Shewas side by side</td><td>'+he("יִשְׁמְרוּ")+' yišmərû (the second one)</td></tr>'+
+   '<tr><td>under a letter with daghesh forte</td><td>'+he("הַמְּלָכִים")+' hamməlāḵîm</td></tr>'+
+   '<tr><td>after a long vowel</td><td>'+he("קֹטְלִים")+' qōṭəlîm</td></tr></tbody></table></div>'+
+   '<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Shewa is SILENT when it is&hellip;</th><th>Example</th></tr></thead><tbody>'+
+   '<tr><td>at the end of a word</td><td>'+he("מֶלֶךְ")+' meleḵ</td></tr>'+
+   '<tr><td>the first of two Shewas side by side</td><td>'+he("יִשְׁמְרוּ")+' yišmərû (the first one)</td></tr>'+
+   '<tr><td>after a short vowel (it closes the syllable)</td><td>'+he("מִצְוָה")+' miṣwâ</td></tr></tbody></table></div>',
+ concepts:[
+  {h:"Why it matters", a:"A vocal Shewa starts a new (very short) syllable; a silent Shewa closes the syllable before it. That decides how you say and transliterate the word.", ex:he("מִצְוָה")+" = miṣ-wâ (silent). "+he("כְּתוּבִים")+" = kə-tû-ḇîm (vocal)."},
+  {h:"Shewa is not on the vowel charts", a:"It belongs to no vowel class (a, e, i, o, u), so it is learned by these rules instead.", ex:"The hateph vowels "+he("ֲ ֱ ֳ")+" are Shewa joined with a short vowel; they are always vocal."},
+  {h:"Check the vowel before it", a:"Short vowel before it &rarr; silent. Long vowel before it &rarr; vocal. This is the rule most often tested.", ex:he("חָכְמָה")+": Qamets Hatuf is short, so the Shewa is silent (ḥoḵ-mâ)."}
+ ]},
+{id:"finals", nav:"II.C Final forms", title:"II.C &middot; Final form letters",
+ intro:"Five letters change shape at the end of a word. The sound and the transliteration do not change.",
+ html:'<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Letter</th><th>Normal</th><th>Final</th><th>Example</th></tr></thead><tbody>'+
+   HFINALS.map(function(f){ return '<tr><td>'+f.name+'</td><td class="he">'+he(f.reg)+'</td><td class="he">'+he(f.fin)+'</td><td>'+he(f.ex)+' '+f.tr+' &mdash; '+f.mean+'</td></tr>'; }).join("")+'</tbody></table></div>',
+ concepts:[
+  {h:"The five", a:"Kaf "+he("ך")+", Mem "+he("ם")+", Nun "+he("ן")+", Pe "+he("ף")+", Tsade "+he("ץ")+". Most of them drop below the line; final Mem closes into a box.", ex:"Memory line: <b>K</b>a<b>M</b> <b>N</b>e<b>P</b>e<b>TS</b> (Kaf, Mem, Nun, Pe, Tsade)."},
+  {h:"Look-alikes to keep apart", a:"Final Kaf "+he("ך")+" vs. final Nun "+he("ן")+" (Kaf is wider); final Mem "+he("ם")+" vs. Samek "+he("ס")+" (Mem is square, Samek is round); Waw "+he("ו")+" vs. final Nun "+he("ן")+" (Nun goes below the line).", ex:he("אֶרֶץ")+" ends in final Tsade; "+he("עַם")+" ends in final Mem."}
+ ]},
+{id:"dagesh", nav:"II.D Begadkephat and daghesh", title:"II.D &middot; Begadkephat letters, daghesh lene and daghesh forte",
+ intro:"Six letters, "+he("ב ג ד כ פ ת")+", have two sounds. The dot inside (daghesh) tells you which, unless it is a daghesh forte.",
+ html:'<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Letter</th><th>With daghesh lene (hard)</th><th>Without (soft)</th></tr></thead><tbody>'+
+   HBGDKPT.map(function(b){ return '<tr><td>'+b.name+' '+he(b.g)+'</td><td>'+he(b.g+"ּ")+' <b>'+b.htr+'</b> &mdash; '+b.hard+'</td><td>'+he(b.g)+' <b>'+b.str+'</b> &mdash; '+b.soft+'</td></tr>'; }).join("")+'</tbody></table></div>',
+ concepts:[
+  {h:"Daghesh lene", a:"Only in the six begadkephat letters. It makes the letter hard. It appears when no vowel comes right before the letter: at the start of a word, or after a silent Shewa.", ex:he("בַּיִת")+" bayit: the "+he("בּ")+" starts the word, so its dot is lene."},
+  {h:"Daghesh forte", a:"Doubles the letter. It can stand in almost any letter, but never in the gutturals "+he("א ע ה ח")+" or "+he("ר")+". A vowel always comes right before it.", ex:he("שַׁבָּת")+" šabbāt: the "+he("בּ")+" follows a vowel, so its dot is forte (bb)."},
+  {h:"How to tell them apart", a:"1) Not a begadkephat letter? Then it is forte. 2) Begadkephat letter with a vowel right before it? Forte. 3) Begadkephat letter with no vowel before it (start of word, after silent Shewa)? Lene.", ex:he("גִּבּוֹר")+" gibbôr: the "+he("גּ")+" is lene (start of word); the "+he("בּ")+" is forte (after Hireq)."}
+ ]},
+{id:"translit", nav:"I.C Transliteration", title:"Transliteration: putting it together",
+ intro:"Write each consonant, then its vowel, left to right. The full letter chart is below.",
+ html:'<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Letter</th><th>Name</th><th>Sound</th><th>Written</th></tr></thead><tbody>'+
+   HLETTERS.map(function(l){ return '<tr><td class="he">'+he(l.g)+(l.fin ? ' '+he(l.fin) : '')+'</td><td>'+l.name+'</td><td>'+l.sound+'</td><td><b>'+l.tr+'</b>'+(l.bgdkpt ? ' (soft: '+HBGDKPT.filter(function(b){ return b.name === l.name; })[0].str+')' : '')+'</td></tr>'; }).join("")+'</tbody></table></div>',
+ concepts:[
+  {h:"The steps", a:"1) Each consonant: hard or soft begadkephat? doubled by a daghesh forte? 2) Each vowel: short (a), long (ā) or unchangeably long (â)? 3) Each Shewa: vocal (ə) or silent (nothing)? 4) Alef = ʾ and Ayin = ʿ, even though they are silent.", ex:he("אִשָּׁה")+" &rarr; ʾ + i + šš + â = ʾiššâ (woman)."},
+  {h:"Vowel letters", a:"A Yod or Waw used as a vowel letter is not written as y or w: it becomes the hat over the vowel.", ex:he("צַדִּיק")+" = ṣaddîq (not ṣaddiyq); "+he("יוֹם")+" = yôm."},
+  {h:"Final He", a:"Qamets followed by a final "+he("ה")+" is written â.", ex:he("תּוֹרָה")+" tôrâ, "+he("הָיָה")+" hāyâ."},
+  {h:"Furtive Pathach", a:"Under a final guttural, Pathach is said before the consonant.", ex:he("רוּחַ")+" = rûaḥ (roo-ach)."}
+ ]},
+{id:"nouns", nav:"III.A Nouns: construct vs. absolute", title:"III.A &middot; Nouns: construct vs. absolute",
+ intro:"Two nouns joined by &ldquo;of.&rdquo; The first is in the construct state, the second in the absolute.",
+ concepts:[
+  {h:"Absolute", a:"The normal, dictionary form of a noun.", ex:he("דָּבָר")+" dāḇār = word; "+he("בַּיִת")+" bayit = house."},
+  {h:"Construct", a:"The noun that comes first and means &ldquo;___ of.&rdquo; It is bound to the absolute noun after it, often shortens its vowels, and <b>never takes the article</b>.", ex:he("דְּבַר יהוה")+" dəḇar YHWH = the word of the LORD; "+he("בֵּית אֱלֹהִים")+" = the house of God."},
+  {h:"Definite or not? Look at the last noun", a:"The whole chain is definite if the absolute noun is definite (has the article, is a name, or has a suffix).", ex:he("דְּבַר הַמֶּלֶךְ")+" = <b>the</b> word of <b>the</b> king (the article is only on "+he("הַמֶּלֶךְ")+")."},
+  {h:"Typical construct endings", a:"Masculine plural "+he("ִים")+" becomes "+he("ֵי")+"; feminine "+he("ָה")+" becomes "+he("ַת")+".", ex:he("בְּנֵי יִשְׂרָאֵל")+" = the sons of Israel; "+he("תּוֹרַת מֹשֶׁה")+" = the law of Moses (from "+he("תּוֹרָה")+")."}
+ ]},
+{id:"preps", nav:"III.B Prepositions", title:"III.B &middot; Prefixed (inseparable) vs. separable prepositions",
+ concepts:[
+  {h:"Inseparable prepositions", a:"Three prepositions are written as a prefix on the next word: "+he("בְּ")+" in, with, by &middot; "+he("כְּ")+" like, as &middot; "+he("לְ")+" to, for. Normally they take Shewa.", ex:he("לְדָוִד")+" lədāwid = to/for David; "+he("בְּרֵאשִׁית")+" = in (the) beginning."},
+  {h:"With the article", a:"Before the article the "+he("ה")+" drops out and the preposition takes the article&rsquo;s vowel (and the daghesh stays).", ex:he("בַּבַּיִת")+" babbayit = in the house; "+he("לַמֶּלֶךְ")+" lammeleḵ = to the king."},
+  {h:"Separable prepositions", a:"Stand as their own word (sometimes joined by a hyphen, maqqef). Common ones: "+he("אֶל")+" to, toward &middot; "+he("עַל")+" on, upon, over &middot; "+he("עִם")+" with &middot; "+he("עַד")+" until &middot; "+he("לִפְנֵי")+" before &middot; "+he("אַחֲרֵי")+" after &middot; "+he("תַּחַת")+" under.", ex:he("עַל הָאָרֶץ")+" = upon the earth."},
+  {h:"מִן goes both ways", a:"The preposition "+he("מִן")+" (from) can stand separate (often with maqqef) or be prefixed as "+he("מִ")+" with a daghesh forte in the next letter.", ex:he("מִן־הָאָרֶץ")+" or "+he("מִמֶּלֶךְ")+" = from a king."}
+ ]},
+{id:"adjectives", nav:"III.B Adjectives", title:"III.B &middot; Adjectives: attributive, predicate, substantival",
+ intro:"Read the pattern: <b>a</b> = article, <b>n</b> = noun, <b>adj</b> = adjective.",
+ concepts:[
+  {h:"Attributive: a-n-a-adj", a:"The adjective describes the noun. It comes <b>after</b> the noun and matches it in gender, number and definiteness, so with a definite noun both have the article.", ex:he("הַמֶּלֶךְ הַטּוֹב")+" = the good king; "+he("הָעָם הַקָּדוֹשׁ")+" = the holy people."},
+  {h:"Predicate: a-n-adj or adj-a-n", a:"The adjective says something about the noun, with &ldquo;is&rdquo; supplied. It matches in gender and number but <b>never has the article</b>, and may come before or after the noun.", ex:he("הַמֶּלֶךְ טוֹב")+" or "+he("טוֹב הַמֶּלֶךְ")+" = the king is good. "+he("קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת")+" = holy, holy, holy is the LORD of hosts (Isa 6:3)."},
+  {h:"Substantival", a:"The adjective stands alone and works as a noun.", ex:he("הַצַּדִּיק")+" = the righteous (one); "+he("הַטּוֹב")+" = the good (thing)."},
+  {h:"No article anywhere", a:"With an indefinite noun, an adjective after it is usually attributive.", ex:he("אִישׁ טוֹב")+" = a good man."}
+ ]},
+{id:"pronouns", nav:"III.C Pronouns", title:"III.C &middot; Pronouns: independent and suffixed",
+ html:'<h3>Independent (subject) pronouns</h3><div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Hebrew</th><th>Meaning</th><th>Hebrew</th><th>Meaning</th></tr></thead><tbody>'+
+   '<tr><td class="he">'+he("אֲנִי / אָנֹכִי")+'</td><td>I</td><td class="he">'+he("אֲנַחְנוּ")+'</td><td>we</td></tr>'+
+   '<tr><td class="he">'+he("אַתָּה")+'</td><td>you (m. sg.)</td><td class="he">'+he("אַתֶּם")+'</td><td>you (m. pl.)</td></tr>'+
+   '<tr><td class="he">'+he("אַתְּ")+'</td><td>you (f. sg.)</td><td class="he">'+he("אַתֵּן")+'</td><td>you (f. pl.)</td></tr>'+
+   '<tr><td class="he">'+he("הוּא")+'</td><td>he</td><td class="he">'+he("הֵם / הֵמָּה")+'</td><td>they (m.)</td></tr>'+
+   '<tr><td class="he">'+he("הִיא")+'</td><td>she</td><td class="he">'+he("הֵן / הֵנָּה")+'</td><td>they (f.)</td></tr></tbody></table></div>'+
+   '<h3>Pronominal suffixes</h3><div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Suffix</th><th>Meaning</th><th>Suffix</th><th>Meaning</th></tr></thead><tbody>'+
+   '<tr><td class="he">'+he("ִי")+'</td><td>my / me</td><td class="he">'+he("נוּ")+'</td><td>our / us</td></tr>'+
+   '<tr><td class="he">'+he("ְךָ")+'</td><td>your / you (m. sg.)</td><td class="he">'+he("כֶם")+'</td><td>your / you (m. pl.)</td></tr>'+
+   '<tr><td class="he">'+he("ֵךְ")+'</td><td>your / you (f. sg.)</td><td class="he">'+he("כֶן")+'</td><td>your / you (f. pl.)</td></tr>'+
+   '<tr><td class="he">'+he("וֹ")+'</td><td>his / him</td><td class="he">'+he("ָם")+'</td><td>their / them (m.)</td></tr>'+
+   '<tr><td class="he">'+he("ָהּ")+'</td><td>her</td><td class="he">'+he("ָן")+'</td><td>their / them (f.)</td></tr></tbody></table></div>',
+ concepts:[
+  {h:"Independent pronouns", a:"Stand alone as their own word, usually as the subject.", ex:he("אֲנִי יְהוָה")+" = I am the LORD."},
+  {h:"Suffix on a noun = possession", a:"Attached to a noun, the suffix means my, your, his&hellip;", ex:he("תּוֹרָתוֹ")+" tôrātô = his law; "+he("בְּרִיתִי")+" = my covenant."},
+  {h:"Suffix on a verb = direct object", a:"Attached to a verb, the suffix is the object: me, you, him&hellip;", ex:he("יְבָרֶכְךָ יְהוָה")+" = the LORD bless <b>you</b> (Num 6:24)."},
+  {h:"Suffix on a preposition", a:"The suffix is the object of the preposition.", ex:he("לִי")+" = to me; "+he("לוֹ")+" = to him."}
+ ]},
+{id:"order", nav:"III.D Word order", title:"III.D &middot; Word order: V-S-DO-M",
+ concepts:[
+  {h:"Verb, Subject, Direct Object, Modifier", a:"The normal order of a Hebrew clause: the verb comes first, then the subject, then the direct object, then any modifier (a prepositional phrase or adverb).", ex:he("וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ")+" = and created (V) God (S) the man (DO) in his image (M) &mdash; Gen 1:27."},
+  {h:"The sign of the direct object", a:"A definite direct object is often marked by "+he("אֵת")+" (or "+he("אֶת־")+"), which is not translated.", ex:"In Gen 1:27, "+he("אֶת־הָאָדָם")+" marks &ldquo;the man&rdquo; as the object."},
+  {h:"Changing the order puts weight on a word", a:"When something other than the verb comes first, it is usually being stressed.", ex:he("בְּרֵאשִׁית בָּרָא אֱלֹהִים")+" (Gen 1:1) puts &ldquo;in the beginning&rdquo; (M) first."}
+ ]},
+{id:"verbs", nav:"III.E Verbs", title:"III.E &middot; Verbs: perfect, imperfect, stems, volitional forms",
+ html:'<h3>Spotting perfect and imperfect</h3><div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Perfect = endings</th><th>Imperfect = prefixes</th></tr></thead><tbody>'+
+   '<tr><td>'+he("קָטַל")+' qāṭal &mdash; he killed (3 m. sg.)</td><td>'+he("יִקְטֹל")+' yiqṭōl &mdash; he will kill (3 m. sg.)</td></tr>'+
+   '<tr><td>'+he("קָטַלְתִּי")+' qāṭaltî &mdash; I killed (1 c. sg.)</td><td>'+he("אֶקְטֹל")+' ʾeqṭōl &mdash; I will kill (1 c. sg.)</td></tr>'+
+   '<tr><td>'+he("קָטְלוּ")+' qāṭəlû &mdash; they killed (3 c. pl.)</td><td>'+he("תִּקְטֹל")+' tiqṭōl &mdash; you will kill (2 m. sg.)</td></tr></tbody></table></div>'+
+   '<h3>The stems: kind of action &times; voice</h3><div class="tblwrap"><table class="ga-tbl"><thead><tr><th></th><th>Active</th><th>Passive</th><th>Reflexive</th></tr></thead><tbody>'+
+   '<tr><td><b>Simple</b></td><td>Qal</td><td>Niphal</td><td>(Niphal)</td></tr>'+
+   '<tr><td><b>Intensive</b></td><td>Piel</td><td>Pual</td><td>Hithpael</td></tr>'+
+   '<tr><td><b>Causative</b></td><td>Hiphil</td><td>Hophal</td><td>&mdash;</td></tr></tbody></table></div>',
+ concepts:[
+  {h:"Perfect = completed action", a:"Built with endings. Usually translated with an English past.", ex:he("בָּרָא אֱלֹהִים")+" = God created (Gen 1:1)."},
+  {h:"Imperfect = continuous (incomplete) action", a:"Built with prefixes ("+he("י ת א נ")+"). Usually translated as present or future.", ex:he("יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד")+" = the LORD will reign forever and ever (Exod 15:18)."},
+  {h:"Person, gender, number", a:"Person: 1st, 2nd, 3rd. Gender: masculine, feminine, or common (one form for both; the 1st person is always common). Number: singular or plural.", ex:he("קָטַלְתִּי")+" = 1st person, common, singular: I killed."},
+  {h:"Stems = kind of action and voice", a:"Kind of action: simple, intensive, causative. Voice: active, passive, reflexive. Qal = simple active; Niphal = simple passive (or reflexive); Piel = intensive active; Pual = intensive passive; Hithpael = intensive reflexive; Hiphil = causative active; Hophal = causative passive.", ex:"Your list marks "+he("הָלַל")+" as a Piel verb: "+he("הַלְלוּ יָהּ")+" = praise the LORD."},
+  {h:"Imperative, jussive, cohortative", a:"Three ways to express will. Imperative = a command to the 2nd person. Jussive = &ldquo;let him / may it&rdquo; (3rd person). Cohortative = &ldquo;let me / let us&rdquo; (1st person).", ex:he("שְׁמַע יִשְׂרָאֵל")+" = Hear, O Israel (imperative, Deut 6:4); "+he("יְהִי אוֹר")+" = let there be light (jussive, Gen 1:3); "+he("נַעֲשֶׂה אָדָם")+" = let us make man (cohortative, Gen 1:26)."}
+ ],
+ flags:["Your guide says Hebrew verbs come in <b>six</b> stems. The usual chart lists seven (Qal, Niphal, Piel, Pual, Hithpael, Hiphil, Hophal), because Hithpael is counted separately. If your class chart lists six, learn that one."]}
+];
+
+/* ================================================================ grammar and alphabet questions */
+var QB = [
+/* overview */
+{s:"overview",t:"mc",q:"Which two parts of the exam carry a fixed 10 points each?",a:"Finishing the textbook and pronunciation",w:["Vocabulary and transliteration","Transliteration and pronunciation","Finishing the textbook and vocabulary"],e:"Textbook reading = 10 points; pronunciation = 10 points."},
+{s:"overview",t:"tf",q:"Pronunciation counts toward the score on this exam.",a:true,e:"His guide: the pronunciation portion contributes 10 points."},
+/* vowels */
+{s:"vowels",t:"mc",q:"Which of these is a <b>short</b> vowel?",a:"Pathach "+he("בַּ"),w:["Qamets "+he("בָּ"),"Tsere "+he("בֵּ"),"Holem "+he("בֹּ")],e:"Pathach is short (a). Qamets, Tsere and Holem are changeable long."},
+{s:"vowels",t:"mc",q:"Which of these is <b>unchangeably long</b>?",a:"Hireq Yod "+he("בִּי"),w:["Hireq "+he("בִּ"),"Seghol "+he("בֶּ"),"Qibbuts "+he("בֻּ")],e:"A vowel written with a vowel letter (י or ו) is unchangeably long."},
+{s:"vowels",t:"mc",q:"Holem Waw "+he("בּוֹ")+" belongs to which class?",a:"Unchangeably long",w:["Changeable long","Short","Reduced"],e:"Holem Waw (ô) is written with a vowel letter, so it is unchangeably long. Holem alone is changeable long."},
+{s:"vowels",t:"mc",q:"Tsere "+he("בֵּ")+" belongs to which class?",a:"Changeable long",w:["Unchangeably long","Short","Reduced"],e:"Tsere (ē) is changeable long; Tsere Yod (ê) is unchangeably long."},
+{s:"vowels",t:"mc",q:"Which list is all <b>short</b> vowels?",a:"Pathach, Seghol, Hireq",w:["Pathach, Qamets, Tsere","Seghol, Tsere, Holem","Hireq, Shureq, Qibbuts"],e:"Short: Pathach, Seghol, Hireq, Qamets Hatuf, Qibbuts. Shureq is unchangeably long."},
+{s:"vowels",t:"mc",q:"How is a changeable long vowel marked in transliteration?",a:"With a line over it (ā, ē, ō)",w:["With a hat over it (â, ê, ô)","With no mark at all (a, e, o)","With a small raised letter (ᵃ, ᵉ, ᵒ)"],e:"Line = changeable long; hat = unchangeably long; no mark = short."},
+{s:"vowels",t:"mc",q:"In "+he("חָכְמָה")+" (wisdom), the first "+he("ָ")+" is:",a:"Qamets Hatuf (short o), in a closed unaccented syllable",w:["Qamets (long ā), in an open accented syllable","Qamets Hatuf (short o), in an open accented syllable","Qamets (long ā), in a closed unaccented syllable"],e:"ḥoḵ-mâ: the syllable is closed by the silent Shewa and unaccented, so the mark is Qamets Hatuf."},
+{s:"vowels",t:"tf",q:"Shureq "+he("בּוּ")+" is a short vowel.",a:false,e:"Shureq (û) is unchangeably long. Qibbuts (u) is the short u."},
+{s:"vowels",t:"tf",q:"In defective writing a long vowel loses its vowel letter but is still long.",a:true,e:"For example "+he("דָּוִיד")+" &rarr; "+he("דָּוִד")+"."},
+{s:"vowels",t:"mc",q:"The three hateph vowels (Hateph Pathach, Seghol, Qamets) are:",a:"Reduced vowels",w:["Short vowels","Changeable long vowels","Unchangeably long vowels"],e:"They are the reduced class, all said like the a in amuse."},
+/* shewa */
+{s:"shewa",t:"mc",q:"In "+he("בְּרִית")+" (covenant), the Shewa is:",a:"Vocal, because it is under the first letter of the word",w:["Silent, because it is under the first letter of the word","Vocal, because it follows a long vowel","Silent, because it closes a syllable"],e:"Shewa under the first letter is always vocal: bərît."},
+{s:"shewa",t:"mc",q:"In "+he("מִצְוָה")+" (commandment), the Shewa is:",a:"Silent, because a short vowel comes before it",w:["Vocal, because a short vowel comes before it","Vocal, because it is under a daghesh forte","Silent, because it is at the end of the word"],e:"Short vowel before it &rarr; it closes the syllable: miṣ-wâ."},
+{s:"shewa",t:"mc",q:"Two Shewas stand side by side in the middle of a word ("+he("יִשְׁמְרוּ")+"). Which is which?",a:"The first is silent, the second vocal",w:["The first is vocal, the second silent","Both are vocal","Both are silent"],e:"First of two = silent; second of two = vocal: yiš-mə-rû."},
+{s:"shewa",t:"mc",q:"A Shewa under a letter with a daghesh forte ("+he("הַמְּלָכִים")+") is:",a:"Vocal",w:["Silent","Silent unless it ends the word","Vocal only at the start of a word"],e:"The doubled letter closes one syllable and starts the next, so the Shewa is vocal: ham-mə-lā-ḵîm."},
+{s:"shewa",t:"mc",q:"A Shewa that comes right after a <b>long</b> vowel ("+he("קֹטְלִים")+") is:",a:"Vocal",w:["Silent","Silent if the word is a verb","Vocal only under a begadkephat letter"],e:"Long vowel before it &rarr; vocal: qō-ṭə-lîm."},
+{s:"shewa",t:"tf",q:"A Shewa at the end of a word, as in "+he("מֶלֶךְ")+", is vocal.",a:false,e:"At the end of a word Shewa is silent: meleḵ."},
+{s:"shewa",t:"mc",q:"How is a vocal Shewa transliterated?",a:"ə (a small upside-down e)",w:["e (a plain e)","Nothing at all","ē (an e with a line)"],e:"Vocal = ə. Silent = nothing."},
+{s:"shewa",t:"mc",q:"In "+he("כְּתוּבִים")+" (writings), the Shewa under "+he("כּ")+" is:",a:"Vocal: kətûḇîm",w:["Silent: ktûḇîm","Vocal: ketûḇîm","Silent: kətûḇîm"],e:"Under the first letter = vocal, written ə."},
+{s:"shewa",t:"tf",q:"Shewa appears in the vowel chart with the short vowels.",a:false,e:"Shewa belongs to no vowel class, so it is not in the charts."},
+/* finals */
+{s:"finals",t:"mc",q:"Which five letters have final forms?",a:"Kaf, Mem, Nun, Pe, Tsade",w:["Bet, Gimel, Dalet, Kaf, Pe","Kaf, Mem, Nun, Ayin, Tsade","Mem, Nun, Samek, Pe, Qof"],e:"KaM NePeTS: Kaf, Mem, Nun, Pe, Tsade."},
+{s:"finals",t:"mc",q:"What is the final form of "+he("מ")+"?",a:he("ם"),w:[he("ן"),he("ס"),he("ך")],e:"Final Mem is the closed box "+he("ם")+". Samek "+he("ס")+" is round."},
+{s:"finals",t:"mc",q:"What is the final form of "+he("נ")+"?",a:he("ן"),w:[he("ך"),he("ו"),he("ף")],e:"Final Nun "+he("ן")+" goes straight down below the line."},
+{s:"finals",t:"mc",q:"What is the final form of "+he("צ")+"?",a:he("ץ"),w:[he("ע"),he("ף"),he("ק")],e:"Final Tsade "+he("ץ")+", as in "+he("אֶרֶץ")+"."},
+{s:"finals",t:"tf",q:"A final form changes how the letter is pronounced.",a:false,e:"Only the shape changes; sound and transliteration stay the same."},
+{s:"finals",t:"tf",q:"Final forms appear only at the end of a word.",a:true,e:"That is what makes them final."},
+/* dagesh */
+{s:"dagesh",t:"mc",q:"Which six letters are the begadkephat letters?",a:he("ב ג ד כ פ ת"),w:[he("ב ג ד ך פ ט"),he("א ה ח ע ר ת"),he("ב ג ד ק פ ת")],e:"Bet, Gimel, Dalet, Kaf, Pe, Taw."},
+{s:"dagesh",t:"mc",q:"What does a daghesh lene do?",a:"Makes a begadkephat letter hard",w:["Doubles any consonant","Makes a begadkephat letter soft","Shows that a letter is silent"],e:"Lene = hard sound (b, g, d, k, p, t). Forte = doubling."},
+{s:"dagesh",t:"mc",q:"What does a daghesh forte do?",a:"Doubles the consonant",w:["Makes the consonant hard","Makes the consonant silent","Marks the accented syllable"],e:"Forte doubles: "+he("שַׁבָּת")+" = šabbāt."},
+{s:"dagesh",t:"mc",q:"Which letters can never take a daghesh forte?",a:"The gutturals "+he("א ע ה ח")+" and "+he("ר"),w:["The begadkephat letters","The five final forms","Sin and Shin"],e:"Gutturals and Resh refuse doubling."},
+{s:"dagesh",t:"mc",q:"In "+he("שַׁבָּת")+", the dot in "+he("בּ")+" is:",a:"Forte, because a vowel comes right before it",w:["Lene, because "+he("ב")+" is a begadkephat letter","Lene, because it is in the middle of the word","Forte, because no vowel comes before it"],e:"A begadkephat letter right after a vowel takes forte: šab-bāt."},
+{s:"dagesh",t:"mc",q:"In "+he("בַּיִת")+", the dot in "+he("בּ")+" is:",a:"Lene, because it starts the word",w:["Forte, because it starts the word","Forte, because a vowel follows it","Lene, because a vowel comes before it"],e:"Begadkephat at the start of a word = lene: bayit."},
+{s:"dagesh",t:"mc",q:"In "+he("אִשָּׁה")+" (woman), the dot in "+he("שּׁ")+" must be:",a:"Forte, because "+he("ש")+" is not a begadkephat letter",w:["Lene, because "+he("ש")+" is not a begadkephat letter","Lene, because it follows a short vowel","Forte, because it ends a syllable"],e:"Any daghesh outside the six begadkephat letters is forte: ʾiššâ."},
+{s:"dagesh",t:"mc",q:"In "+he("גִּבּוֹר")+" (mighty), which is right?",a:he("גּ")+" has a lene, "+he("בּ")+" has a forte",w:[he("גּ")+" has a forte, "+he("בּ")+" has a lene","Both have a lene","Both have a forte"],e:"Start of word = lene; after a vowel = forte: gibbôr."},
+{s:"dagesh",t:"mc",q:"Without a daghesh, "+he("כ")+" is said:",a:"ch as in Bach (ḵ)",w:["k as in king (k)","kh as in khaki (k)","g as in God (g)"],e:"Soft Kaf = ḵ; hard "+he("כּ")+" = k."},
+{s:"dagesh",t:"mc",q:"Without a daghesh, "+he("ב")+" is said and written:",a:"v as in vine, written ḇ",w:["b as in boy, written b","v as in vine, written v","b as in boy, written ḇ"],e:"Soft Bet = ḇ (v sound)."},
+{s:"dagesh",t:"tf",q:"Daghesh lene and daghesh forte look exactly the same.",a:true,e:"Both are a dot in the letter; you tell them apart by the letter and what comes before it."},
+/* translit */
+{s:"translit",t:"mc",q:"How are Alef and Ayin transliterated?",a:"Alef ʾ, Ayin ʿ",w:["Alef ʿ, Ayin ʾ","Both are left out because they are silent","Alef a, Ayin e"],e:"Both are silent but still written: ʾ and ʿ."},
+{s:"translit",t:"mc",q:"Which letter is transliterated ṣ?",a:"Tsade "+he("צ"),w:["Samek "+he("ס"),"Sin "+he("שׂ"),"Shin "+he("שׁ")],e:"Tsade = ṣ; Samek = s; Sin = ś; Shin = š."},
+{s:"translit",t:"mc",q:"Which letter is transliterated ṭ?",a:"Ṭet "+he("ט"),w:["Taw "+he("ת"),"Dalet "+he("ד"),"Ḥet "+he("ח")],e:"Ṭet = ṭ (with a dot); Taw = t."},
+{s:"translit",t:"mc",q:"Which letter is transliterated ḥ?",a:"Ḥet "+he("ח"),w:["He "+he("ה"),"Kaf "+he("כ"),"Ayin "+he("ע")],e:"Ḥet = ḥ (ch as in Bach); He = h."},
+{s:"translit",t:"mc",q:"Shin "+he("שׁ")+" and Sin "+he("שׂ")+" are written:",a:"š and ś",w:["s and š","ś and š","sh and s"],e:"The dot on the right = Shin (š, sh); on the left = Sin (ś, s)."},
+{s:"translit",t:"mc",q:"Why is "+he("צַדִּיק")+" written ṣaddîq and not ṣadiyq?",a:"The Yod is a vowel letter: it makes the î, and the daghesh doubles the d",w:["The Yod is a consonant: it makes the y, and the daghesh hardens the d","The Yod is silent, and the daghesh shows the accent","The Yod is a vowel letter, and the daghesh makes the d soft"],e:"Hireq Yod = î; daghesh forte in "+he("ד")+" = dd."},
+{s:"translit",t:"mc",q:"How do you transliterate "+he("רוּחַ")+" (spirit)?",a:"rûaḥ",w:["rûḥa","ruḥa","rûah"],e:"Furtive Pathach under a final guttural is said before it: rû-aḥ."}
+];
+
+/* ---------------------------------------------------------------- questions built from the 60 words and the letters */
+function vocabWord(v){ return '<span class="he" lang="he" style="font-size:1.6em">'+v.h+'</span>'; }
+function sameishGloss(a, b){ return a.g === b.g || /LORD|^Lord$/.test(a.g) && /LORD|^Lord$/.test(b.g); }
+function vocabQ(v, i, dir){
+  var others = shuffle(HVOCAB.filter(function(o){ return o !== v && !sameishGloss(o, v); }));
+  var same = others.filter(function(o){ return o.pos.split(" ")[0] === v.pos.split(" ")[0] || o.pos.indexOf(v.pos.split(" ").pop()) >= 0; });
+  var wrong = uniqWrong(same.concat(others), function(o){ return dir === "en" ? o.g : o.h; }, 3);
+  if(dir === "en") return {key:"v"+i+"e", s:"vocab", kind:"mc", tag:"Vocabulary", text:"Which Hebrew word means <b>"+v.g+"</b>?",
+    opts:[{html:he(v.h), ok:true}].concat(wrong.map(function(o){ return {html:he(o.h), ok:false}; })),
+    explain:he(v.h)+" ("+HTR[v.h]+") = "+v.g+".", miss:v.g+" &mdash; <b>"+he(v.h)+"</b>"};
+  return {key:"v"+i, s:"vocab", kind:"mc", tag:"Vocabulary", text:"What does "+vocabWord(v)+" mean?",
+    opts:[{html:v.g, ok:true}].concat(wrong.map(function(o){ return {html:o.g, ok:false}; })),
+    explain:he(v.h)+" ("+HTR[v.h]+") = "+v.g+" &mdash; "+v.pos+", list "+v.l+".", miss:he(v.h)+" &mdash; <b>"+v.g+"</b>"};
+}
+function uniqWrong(list, key, n){ var seen = {}, out = []; list.forEach(function(o){ var k = key(o); if(!seen[k] && out.length < n){ seen[k] = 1; out.push(o); } }); return out; }
+/* near-miss transliterations: the slips the exam punishes (length marks, soft letters, doubling, Shewa) */
+var SLIPS = [["â","ā"],["ā","a"],["ô","ō"],["ō","o"],["î","i"],["û","u"],["ê","ē"],["ē","e"],["ḇ","b"],["ḵ","k"],["ḏ","d"],["ə","e"],["ʿ","ʾ"],["ʾ",""],["ṣ","s"],["š","s"],["ṭ","t"],["ḥ","h"],["šš","š"],["dd","d"],["bb","b"],["ă","a"],["ĕ","e"]];
+function slips(tr){
+  var out = [];
+  SLIPS.forEach(function(p){ if(tr.indexOf(p[0]) >= 0){ var x = tr.replace(p[0], p[1]); if(x && x !== tr && out.indexOf(x) < 0) out.push(x); } });
+  for(var i = 0; i < out.length && out.length < 8; i++){
+    SLIPS.forEach(function(p){ if(out[i].indexOf(p[0]) >= 0){ var y = out[i].replace(p[0], p[1]); if(y && y !== tr && out.indexOf(y) < 0 && out.length < 8) out.push(y); } });
+  }
+  return out;
+}
+function translitQ(v, i){
+  var tr = HTR[v.h], wrong = pick(slips(tr), 3);
+  if(wrong.length < 3 || tr === "YHWH") return null;
+  return {key:"t"+i, s:"translit", kind:"mc", tag:"Transliteration", text:"Which is the right transliteration of "+vocabWord(v)+"?",
+    opts:[{html:tr, ok:true}].concat(wrong.map(function(w){ return {html:w, ok:false}; })),
+    explain:he(v.h)+" = <b>"+tr+"</b> ("+v.g+").", miss:he(v.h)+" &mdash; <b>"+tr+"</b>"};
+}
+function letterQs(){
+  var out = [];
+  HLETTERS.forEach(function(l, i){
+    var look = [];
+    HLOOK.forEach(function(g){ if(g.indexOf(l.name) >= 0) g.forEach(function(x){ x = x.replace(/^final /, ""); if(x !== l.name && look.indexOf(x) < 0) look.push(x); }); });
+    var rest = shuffle(HLETTERS.map(function(o){ return o.name; }).filter(function(nm){ return nm !== l.name && look.indexOf(nm) < 0; }));
+    var wrong = look.concat(rest).slice(0, 3);
+    out.push({key:"l"+i, s:"translit", kind:"mc", tag:"Letters", text:"Which letter is this? "+'<span class="he" lang="he" style="font-size:2em">'+l.g+'</span>',
+      opts:[{html:l.name, ok:true}].concat(wrong.map(function(w){ return {html:w, ok:false}; })),
+      explain:he(l.g)+" is "+l.name+": "+l.sound+", written "+l.tr+".", miss:he(l.g)+" &mdash; <b>"+l.name+"</b>"});
+  });
+  return out;
+}
+APP.kinds = [
+  {id:"vocab", label:"Vocabulary", when:function(sec){ return sec === "all" || sec === "vocab"; },
+   make:function(sec, n){ return HVOCAB.map(function(v, i){ return vocabQ(v, i, Math.random() < 0.5 ? "he" : "en"); }); }},
+  {id:"translit", label:"Transliteration", when:function(sec){ return sec === "all" || sec === "translit"; },
+   make:function(){ return HVOCAB.map(translitQ).filter(Boolean); }},
+  {id:"letters", label:"Letters", when:function(sec){ return sec === "all" || sec === "translit"; },
+   make:function(){ return letterQs(); }}
+];
+APP.mixKinds = ["vocab", "translit"];
+/* generated questions carry their own section names for the results table */
+APP.sections.push({id:"vocab", nav:"Vocabulary (60 words)", title:"Vocabulary: the 60 words", noQuiz:true,
+  intro:"All six lists. The <b>Words</b> tab has them as flashcards.",
+  html:'<div class="tblwrap"><table class="ga-tbl"><thead><tr><th>Hebrew</th><th>Written</th><th>Meaning</th><th>List</th></tr></thead><tbody>'+
+    HVOCAB.map(function(v){ return '<tr><td class="he">'+he(v.h)+'</td><td>'+HTR[v.h]+'</td><td>'+v.g+' <span style="color:var(--muted);font-size:13px">('+v.pos+')</span></td><td>'+v.l+'</td></tr>'; }).join("")+'</tbody></table></div>'});
+
+/* ---------------------------------------------------------------- the Words tab: flashcards by list */
+APP.tabs = [{id:"words", label:"Words",
+  render:function(root){
+    var sel = store ? (store.get("words.list") || "all") : "all";
+    root.innerHTML = '<div class="ga-pick"><span class="label">List</span><div class="seg" id="wList">'+
+      [["all","All 60"],["1","1"],["2","2"],["3","3"],["4","4"],["5","5"],["6","6"]].map(function(o){ return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(o[0] === sel)+'">'+o[1]+'</button>'; }).join("")+
+      '</div><div class="seg" id="wDir"><button type="button" data-v="he" aria-pressed="true">Hebrew first</button><button type="button" data-v="en" aria-pressed="false">English first</button></div></div><div id="wCards"></div>';
+    var cards = makeCards($("#wCards")), dir = "he";
+    function load(){
+      var list = HVOCAB.filter(function(v){ return sel === "all" || String(v.l) === sel; });
+      cards.load(shuffle(list).map(function(v){
+        var heFace = '<div class="mid he" lang="he">'+v.h+'</div>', enFace = '<div class="bname">'+v.g+'</div><div class="bsound" style="margin-top:10px">'+v.pos+'</div>';
+        return dir === "he" ? {front:heFace, back:enFace+'<div class="btr" style="margin-top:10px">'+HTR[v.h]+'</div>'} : {front:enFace, back:heFace+'<div class="btr" style="margin-top:10px">'+HTR[v.h]+'</div>'};
+      }));
+    }
+    $("#wList").addEventListener("click", function(e){ var b = e.target.closest("button"); if(!b) return; sel = b.getAttribute("data-v"); store.set("words.list", sel); $$("#wList button").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); load(); });
+    $("#wDir").addEventListener("click", function(e){ var b = e.target.closest("button"); if(!b) return; dir = b.getAttribute("data-v"); $$("#wDir button").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); load(); });
+    load();
+    APP.tabs[0].keys = function(ev){ return cards.keys(ev); };
+  }}];
+APP.tabOrder = ["start","guide","words","practice"];
+
+/* ================================================================ grammar questions (section III of his guide) */
+QB = QB.concat([
+{s:"overview",t:"mc",q:"Which part of the exam asks you to write Hebrew words in English letters?",a:"Transliteration",w:["Vocabulary","Pronunciation","Grammar"],e:"Transliteration = Hebrew letters and vowels into English letters."},
+{s:"overview",t:"tf",q:"The vocabulary on the exam comes from your six lists (60 words).",a:true,e:"Lists 1&ndash;6, 60 words, in the Words tab."},
+/* nouns */
+{s:"nouns",t:"mc",q:"In "+he("דְּבַר יהוה")+" (the word of the LORD), which noun is in the construct state?",a:he("דְּבַר")+" (word), the first noun",w:[he("יהוה")+" (LORD), the second noun","Both nouns are construct","Neither: it is an adjective phrase"],e:"The construct comes first and means &ldquo;word of.&rdquo;"},
+{s:"nouns",t:"mc",q:"Which state is the normal dictionary form of a noun?",a:"Absolute",w:["Construct","Predicate","Attributive"],e:"Absolute = dictionary form; construct = the bound &ldquo;of&rdquo; form."},
+{s:"nouns",t:"tf",q:"A noun in the construct state never takes the article.",a:true,e:"Definiteness comes from the absolute noun at the end of the chain."},
+{s:"nouns",t:"mc",q:"How do you translate "+he("דְּבַר הַמֶּלֶךְ")+"?",a:"The word of the king",w:["A word of a king","The king&rsquo;s good word","The word is the king"],e:"The absolute "+he("הַמֶּלֶךְ")+" is definite, so the whole chain is: the word of the king."},
+{s:"nouns",t:"mc",q:"The masculine plural ending "+he("ִים")+" in the construct becomes:",a:he("ֵי"),w:[he("וֹת"),he("ַת"),he("ָה")],e:he("בָּנִים")+" (sons) &rarr; "+he("בְּנֵי יִשְׂרָאֵל")+" (sons of Israel)."},
+{s:"nouns",t:"mc",q:he("תּוֹרָה")+" (law) in the construct is "+he("תּוֹרַת")+". Which change happened?",a:"The feminine "+he("ָה")+" became "+he("ַת"),w:["The masculine "+he("ִים")+" became "+he("ֵי"),"The article was added to the front","A pronominal suffix was added"],e:he("תּוֹרַת מֹשֶׁה")+" = the law of Moses."},
+{s:"nouns",t:"tf",q:"In a construct chain, the article goes on the first noun to make the phrase definite.",a:false,e:"The article goes on the last (absolute) noun only."},
+/* prepositions */
+{s:"preps",t:"mc",q:"Which three prepositions are inseparable (written as a prefix)?",a:he("בְּ כְּ לְ"),w:[he("אֶל עַל עִם"),he("בְּ עַל לְ"),he("מִן עַד לְ")],e:he("בְּ")+" in/with/by, "+he("כְּ")+" like/as, "+he("לְ")+" to/for."},
+{s:"preps",t:"mc",q:"What does "+he("כְּ")+" mean?",a:"Like, as",w:["In, with, by","To, for","From, out of"],e:he("כְּ")+" = like, as. "+he("בְּ")+" = in; "+he("לְ")+" = to."},
+{s:"preps",t:"mc",q:"Why is "+he("לַמֶּלֶךְ")+" (to the king) written with "+he("לַ")+" and no "+he("ה")+"?",a:"The article&rsquo;s "+he("ה")+" drops and the preposition takes its vowel",w:["The preposition drops and the article takes its vowel","The "+he("ה")+" became a daghesh lene in the "+he("ל"),"A pronominal suffix replaced the article"],e:"Inseparable preposition + article: the "+he("ה")+" drops out: lammeleḵ."},
+{s:"preps",t:"mc",q:"Which of these is a separable preposition?",a:he("עַל")+" (on, upon)",w:[he("בְּ")+" (in)",he("לְ")+" (to, for)",he("כְּ")+" (like)"],e:"Separable prepositions stand as their own word: "+he("עַל, אֶל, עִם")+"."},
+{s:"preps",t:"tf",q:he("מִן")+" (from) can stand alone or be prefixed to the next word as "+he("מִ")+".",a:true,e:"Prefixed, it leaves a daghesh forte in the next letter: "+he("מִמֶּלֶךְ")+"."},
+{s:"preps",t:"mc",q:"How do you read "+he("בַּבַּיִת")+"?",a:"babbayit &mdash; in the house",w:["bəbayit &mdash; in a house","habbayit &mdash; the house","babbayit &mdash; to the house"],e:he("בְּ")+" + article + "+he("בַּיִת")+" = in the house."},
+/* adjectives */
+{s:"adjectives",t:"mc",q:"The pattern a-n-a-adj ("+he("הַמֶּלֶךְ הַטּוֹב")+") is:",a:"Attributive: the good king",w:["Predicate: the king is good","Substantival: the good one","Construct: the king of good"],e:"Article on both noun and adjective = attributive."},
+{s:"adjectives",t:"mc",q:"The pattern a-n-adj ("+he("הַמֶּלֶךְ טוֹב")+") is:",a:"Predicate: the king is good",w:["Attributive: the good king","Substantival: the good one","Attributive: a good king"],e:"Definite noun, adjective without the article = predicate."},
+{s:"adjectives",t:"mc",q:he("טוֹב הַמֶּלֶךְ")+" (adj-a-n) means:",a:"The king is good",w:["The good king","A good king","The good one of the king"],e:"Adjective before the noun and without the article = predicate."},
+{s:"adjectives",t:"mc",q:he("הַצַּדִּיק")+" standing alone (&ldquo;the righteous one&rdquo;) is an adjective used:",a:"Substantivally",w:["Attributively","Predicatively","In the construct"],e:"An adjective used as a noun is substantival."},
+{s:"adjectives",t:"mc",q:"In Isaiah 6:3, "+he("קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת")+", the adjective is used:",a:"Predicatively: holy is the LORD of hosts",w:["Attributively: the holy LORD of hosts","Substantivally: the holy ones of the LORD","In the construct: the holiness of the LORD"],e:"Adjective first, no article, definite noun after = predicate (adj-a-n)."},
+{s:"adjectives",t:"tf",q:"An attributive adjective usually comes before its noun.",a:false,e:"Attributive adjectives follow the noun; predicate adjectives can come before or after."},
+{s:"adjectives",t:"tf",q:"A predicate adjective never takes the article.",a:true,e:"That is how you spot it."},
+/* pronouns */
+{s:"pronouns",t:"mc",q:"A pronominal suffix on a <b>noun</b> shows:",a:"Possession (my, his, your)",w:["The direct object (me, him, you)","The subject (I, he, you)","The construct state"],e:"On nouns = possession; on verbs = direct object."},
+{s:"pronouns",t:"mc",q:"A pronominal suffix on a <b>verb</b> shows:",a:"The direct object (me, him, you)",w:["Possession (my, his, your)","The subject (I, he, you)","The stem of the verb"],e:he("יְבָרֶכְךָ")+" = he will bless <b>you</b>."},
+{s:"pronouns",t:"mc",q:"What does "+he("תּוֹרָתוֹ")+" mean?",a:"His law",w:["My law","Your law","Their law"],e:he("וֹ")+" = his / him."},
+{s:"pronouns",t:"mc",q:"What does "+he("בְּרִיתִי")+" mean?",a:"My covenant",w:["His covenant","Our covenant","Your covenant"],e:he("ִי")+" = my / me."},
+{s:"pronouns",t:"mc",q:"Which independent pronoun means &ldquo;I&rdquo;?",a:he("אֲנִי"),w:[he("אַתָּה"),he("הוּא"),he("אֲנַחְנוּ")],e:he("אֲנִי")+" (or "+he("אָנֹכִי")+") = I; "+he("אֲנַחְנוּ")+" = we."},
+{s:"pronouns",t:"mc",q:"In "+he("יְבָרֶכְךָ יְהוָה")+" (Num 6:24), the suffix "+he("ךָ")+" is:",a:"The direct object: the LORD bless you",w:["Possession: the LORD&rsquo;s blessing","The subject: you bless the LORD","Possession: your LORD blesses"],e:"Suffix on a verb = direct object."},
+{s:"pronouns",t:"tf",q:"Independent pronouns are attached to the end of nouns.",a:false,e:"Independent pronouns stand alone; suffixes attach."},
+/* word order */
+{s:"order",t:"mc",q:"What is the normal word order of a Hebrew clause?",a:"Verb, subject, direct object, modifier",w:["Subject, verb, direct object, modifier","Subject, direct object, verb, modifier","Modifier, verb, subject, direct object"],e:"V-S-DO-M."},
+{s:"order",t:"mc",q:"In "+he("וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ")+" (Gen 1:27), which word is the subject?",a:he("אֱלֹהִים")+" (God)",w:[he("וַיִּבְרָא")+" (and he created)",he("הָאָדָם")+" (the man)",he("בְּצַלְמוֹ")+" (in his image)"],e:"V "+he("וַיִּבְרָא")+", S "+he("אֱלֹהִים")+", DO "+he("אֶת־הָאָדָם")+", M "+he("בְּצַלְמוֹ")+"."},
+{s:"order",t:"mc",q:"In the same verse, "+he("בְּצַלְמוֹ")+" (in his image) is the:",a:"Modifier",w:["Direct object","Subject","Verb"],e:"A prepositional phrase is a modifier, last in V-S-DO-M."},
+{s:"order",t:"mc",q:"What does "+he("אֵת")+" / "+he("אֶת־")+" mark?",a:"A definite direct object",w:["The subject of the verb","A construct noun","An indefinite modifier"],e:"Your list: the sign of the accusative (direct object). It is not translated."},
+{s:"order",t:"tf",q:"In Genesis 1:1, "+he("בְּרֵאשִׁית")+" comes before the verb, which puts weight on it.",a:true,e:"Putting the modifier first stresses it."},
+/* verbs */
+{s:"verbs",t:"mc",q:"The perfect usually describes:",a:"Completed action",w:["Continuous (incomplete) action","A command to someone","A wish in the third person"],e:"Perfect = completed; imperfect = continuous."},
+{s:"verbs",t:"mc",q:"The imperfect usually describes:",a:"Continuous (incomplete) action",w:["Completed action","A command to the second person","Only past events"],e:"Imperfect = continuous, translated present or future."},
+{s:"verbs",t:"mc",q:"How do you spot an imperfect?",a:"It is built with prefixes ("+he("י ת א נ")+")",w:["It is built only with endings","It always has a daghesh forte","It always ends in "+he("ָה")],e:he("יִקְטֹל")+" he will kill; the perfect "+he("קָטַל")+" uses endings."},
+{s:"verbs",t:"mc",q:"Which three persons do Hebrew verbs have?",a:"1st, 2nd and 3rd",w:["1st and 3rd only","2nd and 3rd only","1st, 2nd, 3rd and 4th"],e:"Person 1, 2, 3; genders masculine, feminine, common; numbers singular, plural."},
+{s:"verbs",t:"mc",q:"Besides masculine and feminine, verbs can be:",a:"Common (one form for both)",w:["Neuter","Dual","Reflexive"],e:"Common gender, as in the 1st person."},
+{s:"verbs",t:"mc",q:"The stems express two things. Which pair?",a:"Kind of action (simple, intensive, causative) and voice (active, passive, reflexive)",w:["Tense (past, future) and mood (real, unreal)","Person (1, 2, 3) and number (singular, plural)","Gender (masculine, feminine) and definiteness"],e:"His guide: kind of action and voice."},
+{s:"verbs",t:"mc",q:"Which stem is simple active?",a:"Qal",w:["Piel","Hiphil","Niphal"],e:"Qal = simple active; Niphal = simple passive; Piel = intensive; Hiphil = causative."},
+{s:"verbs",t:"mc",q:"Which stem is causative active?",a:"Hiphil",w:["Hophal","Piel","Hithpael"],e:"Hiphil = causative active; Hophal = causative passive."},
+{s:"verbs",t:"mc",q:"Which stem is intensive reflexive?",a:"Hithpael",w:["Niphal","Pual","Hophal"],e:"Hithpael = intensive reflexive."},
+{s:"verbs",t:"mc",q:"An imperative is a command in which person?",a:"2nd person",w:["1st person","3rd person","Any person"],e:"Imperative 2nd, jussive 3rd, cohortative 1st."},
+{s:"verbs",t:"mc",q:he("יְהִי אוֹר")+" &mdash; &ldquo;let there be light&rdquo; (Gen 1:3) &mdash; is a:",a:"Jussive (3rd person)",w:["Cohortative (1st person)","Imperative (2nd person)","Perfect (completed)"],e:"&ldquo;Let it be&rdquo; in the 3rd person = jussive."},
+{s:"verbs",t:"mc",q:he("נַעֲשֶׂה אָדָם")+" &mdash; &ldquo;let us make man&rdquo; (Gen 1:26) &mdash; is a:",a:"Cohortative (1st person)",w:["Jussive (3rd person)","Imperative (2nd person)","Imperfect (continuous)"],e:"&ldquo;Let us&rdquo; = 1st person = cohortative."},
+{s:"verbs",t:"mc",q:he("שְׁמַע יִשְׂרָאֵל")+" &mdash; &ldquo;Hear, O Israel&rdquo; (Deut 6:4) &mdash; is a:",a:"Imperative (2nd person)",w:["Jussive (3rd person)","Cohortative (1st person)","Perfect (completed)"],e:"A direct command to &ldquo;you&rdquo; = imperative."},
+{s:"verbs",t:"tf",q:"Hebrew verbs have two tenses: perfect and imperfect.",a:true,e:"His guide: perfect and imperfect."},
+{s:"verbs",t:"tf",q:"A jussive is a wish or command in the 1st person (&ldquo;let me, let us&rdquo;).",a:false,e:"That is the cohortative; the jussive is 3rd person."}
+]);
+
+/* ================================================================ the study-guide engine
+   One engine for every exam page. The data file sets APP:
+     APP.id        localStorage prefix
+     APP.start     {intro, tables:[{h, rows:[[a,b]]}], go:[[label,"sec/n/kind"]], html}
+     APP.sections  [{id, nav, title, intro, head:{pages,question,goals}, html, terms:[[t,d]],
+                     concepts:[{h,p,a,ex}], review:[[q,a]], checks:[{n,q,o:[..],a,e}], flags:[..]}]
+     APP.cross     optional {title, theme, items:[[q,a]]} — shown as the last stop of the guide
+     QB            [{s, t:"mc"|"tf", q, a, w:[..], e, ap}]
+     APP.kinds     extra practice kinds [{id, label, make(sec, n)}] (questions built in code)
+     APP.mixKinds  ids of extra kinds that also feed "Mixed"
+     APP.tabs      extra tabs [{id, label, intro, render(root)}]                                 */
+
+/* ---------------------------------------------------------------- helpers */
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function pick(a,n){ return shuffle(a).slice(0,n); }
+function strip(s){ return String(s).replace(/<[^>]+>/g,""); }
+var store = {
+  get:function(k){ try{ return localStorage.getItem(APP.id+"."+k); }catch(e){ return null; } },
+  set:function(k,v){ try{ localStorage.setItem(APP.id+"."+k, v); }catch(e){} }
+};
+var CORNERS = ['tl','tr','bl','br'].map(function(c){ return '<svg class="c '+c+'" aria-hidden="true"><use href="#corner"/></svg>'; }).join('');
+function divider(){ return '<div class="divider"><span>&#9670;</span></div>'; }
+var SEC = {}; APP.sections.forEach(function(s){ SEC[s.id] = s; });
+var SEC_IDS = APP.sections.map(function(s){ return s.id; });
+function secName(id){ return SEC[id] ? (SEC[id].nav || SEC[id].title) : ""; }
+
+/* ---- verdicts by grade: warm, plain, never a joke at the reader's expense ---- */
+var VERDICTS = [
+  {min:100, a:"Nothing left to fix here. Try a longer set or another section next.", t:["Flawless.","Perfect — every one.","Nothing to correct."]},
+  {min:85,  a:"Strong. The misses below are the whole job now.", t:["Strong.","Very well done.","Excellent work."]},
+  {min:70,  a:"A solid base, with a few real gaps. Read the misses, then take it again.", t:["Good work.","A solid pass.","Coming along nicely."]},
+  {min:50,  a:"About half. A pass through the study guide for these sections, then test again, will lift this quickly.", t:["Halfway there.","A fair start.","Keep going."]},
+  {min:0,   a:"It is easier to test once the material is in place — read the study guide first, then come back.", t:["A first pass.","Early days.","Begin with the study guide."]}
+];
+function verdictFor(p){
+  for(var i=0;i<VERDICTS.length;i++){ if(p >= VERDICTS[i].min){ var v = VERDICTS[i]; return {t:pick(v.t,1)[0], a:v.a}; } }
+  return {t:VERDICTS[4].t[0], a:VERDICTS[4].a};
+}
+
+/* ---------------------------------------------------------------- questions */
+function fromQB(b, i){
+  var q = {key:"q"+i, s:b.s, ap:!!b.ap, kind:b.t, text:b.q, explain:b.e};
+  if(b.t === "tf"){
+    q.opts = [{html:"True", ok:b.a === true, cls:"tf"}, {html:"False", ok:b.a === false, cls:"tf"}];
+    q.miss = strip(b.q) + " — <b>" + (b.a ? "True" : "False") + "</b>";
+  } else {
+    q.opts = shuffle([{html:b.a, ok:true}].concat(b.w.map(function(w){ return {html:w, ok:false}; })));
+    q.miss = strip(b.q) + " — <b>" + b.a + "</b>";
+  }
+  return q;
+}
+var CHECKS = [];
+APP.sections.forEach(function(s){ (s.checks || []).forEach(function(c){ CHECKS.push({s:s.id, c:c}); }); });
+function fromCheck(x, i){
+  var c = x.c;
+  return {key:"c"+i, s:x.s, kind:"mc", pc:c.n, fixed:true, text:c.q,
+    opts:c.o.map(function(o, j){ return {html:o, ok:j === c.a}; }),
+    explain:c.e, miss:strip(c.q) + " — <b>" + c.o[c.a] + "</b>"};
+}
+function inSec(sec){ return function(s){ return sec === "all" || s === sec; }; }
+function kindDef(id){ return (APP.kinds || []).filter(function(k){ return k.id === id; })[0]; }
+/* spread a pool across sections so a short set still visits every one */
+function spread(pool, n){
+  var by = {}, order = [];
+  shuffle(pool).forEach(function(q){ if(!by[q.s]){ by[q.s] = []; order.push(q.s); } by[q.s].push(q); });
+  order = shuffle(order);
+  var out = [], k = 0;
+  while(out.length < n && order.some(function(s){ return by[s].length; })){
+    var s = order[k % order.length]; if(by[s].length) out.push(by[s].shift()); k++;
+  }
+  return shuffle(out);
+}
+function practiceQuestions(cfg){
+  var sec = cfg.sec || "all", n = cfg.n === 0 ? 0 : (cfg.n || 10), kind = cfg.kind || "all";
+  var ok = inSec(sec), pool = [];
+  if(kind === "pc"){
+    CHECKS.forEach(function(x, i){ if(ok(x.s)) pool.push(fromCheck(x, i)); });
+    return n ? pool.slice(0, n) : pool;
+  }
+  var kd = kindDef(kind);
+  if(kd){ pool = kd.make(sec, n || 9999) || []; return n ? shuffle(pool).slice(0, n) : shuffle(pool); }
+  QB.forEach(function(b, i){
+    if(!ok(b.s)) return;
+    if(kind === "mc" && b.t !== "mc") return;
+    if(kind === "tf" && b.t !== "tf") return;
+    if(kind === "ap" && !b.ap) return;
+    pool.push(fromQB(b, i));
+  });
+  if(kind === "all"){
+    CHECKS.forEach(function(x, i){ if(ok(x.s) && Math.random() < 0.5) pool.push(fromCheck(x, i)); });
+    (APP.mixKinds || []).forEach(function(id){
+      var d = kindDef(id); if(!d || (d.when && !d.when(sec))) return;
+      var extra = d.make(sec, 6) || [];
+      pool = pool.concat(sec === "all" ? pick(extra, Math.max(2, Math.round((n || 20) / 6))) : extra);
+    });
+  }
+  if(!n) return shuffle(pool);
+  return sec === "all" ? spread(pool, n) : shuffle(pool).slice(0, n);
+}
+function kindsFor(sec){
+  var ok = inSec(sec), list = [["all","Mixed"]];
+  if(QB.some(function(b){ return ok(b.s) && b.t === "mc"; })) list.push(["mc","Multiple choice"]);
+  if(QB.some(function(b){ return ok(b.s) && b.t === "tf"; })) list.push(["tf","True / false"]);
+  if(QB.some(function(b){ return ok(b.s) && b.ap; })) list.push(["ap","Apply it"]);
+  (APP.kinds || []).forEach(function(k){ if(!k.when || k.when(sec)) list.push([k.id, k.label]); });
+  if(CHECKS.some(function(x){ return ok(x.s); })) list.push(["pc", APP.pcLabel || "His practice check"]);
+  return list;
+}
+
+/* ---- the pure parts can be tested outside a browser ---- */
+if(typeof window === "undefined"){
+  module.exports = {APP:APP, QB:QB, SEC:SEC, SEC_IDS:SEC_IDS, CHECKS:CHECKS, VERDICTS:VERDICTS,
+    fromQB:fromQB, fromCheck:fromCheck, practiceQuestions:practiceQuestions, kindsFor:kindsFor, verdictFor:verdictFor};
+  return;
+}
+
+/* ---------------------------------------------------------------- flashcards */
+function makeCards(root){
+  root.innerHTML =
+    '<div class="flashWrap"><div class="flash"><div class="flashInner">'+
+      '<div class="face front card-corners">'+CORNERS+'<div class="fc"></div></div>'+
+      '<div class="face back card-corners">'+CORNERS+'<div class="fc"></div></div>'+
+    '</div></div>'+
+    '<div class="progress"><i style="width:0"></i></div><p class="counter"></p>'+
+    '<div class="toolbar tight"><button class="btn prev" type="button">&lsaquo; Prev</button><button class="btn primary flip" type="button">Flip</button><button class="btn next" type="button">Next &rsaquo;</button></div></div>';
+  var deck = [], idx = 0;
+  var flash = $(".flash", root), fF = $(".face.front .fc", root), fB = $(".face.back .fc", root), bar = $(".progress i", root), counter = $(".counter", root);
+  function render(){
+    if(!deck.length) return;
+    var d = deck[idx]; fF.innerHTML = d.front; fB.innerHTML = d.back;
+    counter.textContent = (idx+1) + " of " + deck.length;
+    bar.style.width = ((idx+1) / deck.length * 100) + "%";
+  }
+  function unflip(){
+    if(!flash.classList.contains("flipped")) return;
+    flash.classList.add("noanim"); flash.classList.remove("flipped");
+    void flash.offsetWidth; flash.classList.remove("noanim");
+  }
+  function go(step){ unflip(); idx = (idx + step + deck.length) % deck.length; render(); }
+  function flip(){ flash.classList.toggle("flipped"); }
+  flash.addEventListener("click", flip);
+  $(".flip", root).addEventListener("click", flip);
+  $(".next", root).addEventListener("click", function(){ go(1); });
+  $(".prev", root).addEventListener("click", function(){ go(-1); });
+  return {
+    load:function(d){ deck = d; idx = 0; unflip(); render(); },
+    keys:function(e){
+      if(e.key === "ArrowRight"){ go(1); return true; }
+      if(e.key === "ArrowLeft"){ go(-1); return true; }
+      if(e.key === " " || e.key === "Spacebar"){ flip(); return true; }
+      return false;
+    }
+  };
+}
+
+/* ---------------------------------------------------------------- quiz */
+function makeQuiz(root, gen){
+  var qs = [], qi = 0, score = 0, missed = [], answered = false, started = false;
+  function start(list){
+    qs = (list || gen()).map(function(q){ var c = {}; for(var k in q) c[k] = q[k]; delete c.got;
+      if(c.kind !== "tf" && !c.fixed) c.opts = shuffle(c.opts); return c; });
+    qi = 0; score = 0; missed = []; started = true; render();
+  }
+  function shell(){
+    if(!$(".dots", root)) root.innerHTML = '<div class="quizWrap"><div class="dots"></div><div class="qbody"></div></div>';
+    return $(".qbody", root);
+  }
+  function dots(){
+    var d = $(".dots", root); d.innerHTML = "";
+    if(qs.length > 40) return;
+    qs.forEach(function(q, i){
+      var s = document.createElement("i");
+      if(q.got === true) s.className = "ok"; else if(q.got === false) s.className = "no"; else if(i === qi) s.className = "on";
+      d.appendChild(s);
+    });
+  }
+  function tagFor(q){
+    var t = q.tag || (q.ap ? "Apply it" : (q.kind === "tf" ? "True or false" : "Multiple choice"));
+    return '<span class="qtag">'+t+'</span>' + (q.pc ? '<span class="qtag real">Study guide &middot; '+q.pc+'</span>' : '');
+  }
+  function render(){
+    var body = shell(); dots();
+    if(!qs.length){ body.innerHTML = '<p class="hint">No questions of this kind here yet. Pick another kind or section.</p>'; return; }
+    if(qi >= qs.length){ results(); return; }
+    var q = qs[qi]; answered = false;
+    body.innerHTML =
+      '<div class="qcard card-corners">'+CORNERS+
+        '<div class="qnum">Question '+(qi+1)+' of '+qs.length+(q.s && SEC[q.s] ? ' &middot; '+secName(q.s) : '')+'</div>'+
+        '<div style="text-align:center;margin-top:10px">'+tagFor(q)+'</div>'+
+        '<p class="qtext">'+q.text+'</p>'+
+        '<div class="opts'+(q.kind === "tf" ? " two" : "")+'"></div><p class="feedback"></p>'+
+        '<div class="qfoot"><button class="btn primary next" type="button" hidden>Next &rsaquo;</button></div>'+
+      '</div>';
+    var wrap = $(".opts", body);
+    q.opts.forEach(function(o, i){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt " + (o.cls || "");
+      b.innerHTML = '<span class="k">'+(i+1)+'</span>' + o.html;
+      b.addEventListener("click", function(){ answer(o, b); });
+      wrap.appendChild(b);
+    });
+    $(".next", body).addEventListener("click", function(){ qi++; render(); });
+  }
+  function answer(o, node){
+    if(answered) return;
+    var q = qs[qi], body = $(".qbody", root);
+    $$(".opt", body).forEach(function(b, i){ b.disabled = true; if(q.opts[i].ok) b.classList.add("correct"); });
+    if(!o.ok) node.classList.add("wrong");
+    q.got = !!o.ok; answered = true;
+    if(o.ok){ score++; $(".feedback", body).innerHTML = "<b>Correct.</b> " + q.explain; }
+    else { missed.push(q); $(".feedback", body).innerHTML = "<b>Not this one.</b> " + q.explain; }
+    dots();
+    var nb = $(".next", body); nb.hidden = false; nb.textContent = (qi === qs.length-1) ? "See results" : "Next"; nb.focus();
+  }
+  function results(){
+    var body = $(".qbody", root);
+    var pct = qs.length ? Math.round(score / qs.length * 100) : 0, v = verdictFor(pct);
+    var html = '<div class="result card-corners">'+CORNERS+'<div class="big">'+score+'/'+qs.length+'</div><div class="rsub">'+pct+' percent</div>'+
+      '<h3 style="font-family:var(--serif);font-weight:400;font-size:26px;margin:16px 0 0">'+v.t+'</h3><p class="verdict">'+v.a+'</p>';
+    var rows = SEC_IDS.map(function(id){
+      var mine = qs.filter(function(q){ return q.s === id; }); if(!mine.length) return "";
+      var ok = mine.filter(function(q){ return q.got; }).length;
+      return '<tr><td>'+secName(id)+'</td><td style="text-align:right;font-variant-numeric:tabular-nums">'+ok+' / '+mine.length+'</td></tr>';
+    }).join("");
+    if(rows) html += '<div style="max-width:440px;margin:22px auto 0"><table class="ga-tbl"><tbody>'+rows+'</tbody></table></div>';
+    if(missed.length) html += '<div class="misslist">' + missed.map(function(q){ return '<div><span class="g">'+q.miss+'</span><span class="t">'+q.explain+'</span></div>'; }).join("") + '</div>';
+    html += '<div class="toolbar" style="margin:26px 0 0"><button class="btn primary again" type="button">New set</button>'+
+            (missed.length ? '<button class="btn missed" type="button">Practice the misses</button>' : '')+'</div></div>';
+    body.innerHTML = html;
+    $(".again", body).addEventListener("click", function(){ start(null); });
+    if($(".missed", body)){ var m = missed.slice(); $(".missed", body).addEventListener("click", function(){ start(m); }); }
+    dots();
+  }
+  return {
+    start:start,
+    ensure:function(){ if(!started) start(null); },
+    keys:function(e){
+      var body = $(".qbody", root); if(!body) return false;
+      if(/^[1-9]$/.test(e.key)){ var b = $$(".opt", body)[parseInt(e.key,10)-1]; if(b && !b.disabled){ b.click(); return true; } }
+      else if(e.key === "Enter"){ var nb = $(".next", body); if(nb && !nb.hidden){ nb.click(); return true; } }
+      return false;
+    }
+  };
+}
+
+/* ---------------------------------------------------------------- the three main views */
+function segHtml(attr, val, list){
+  return '<div class="seg" data-q="'+attr+'">'+list.map(function(o){ return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(String(o[0]) === String(val))+'">'+o[1]+'</button>'; }).join("")+'</div>';
+}
+function tableHtml(rows, head){
+  return '<div class="tblwrap"><table class="ga-tbl">'+(head ? '<thead><tr>'+head.map(function(h){ return '<th>'+h+'</th>'; }).join("")+'</tr></thead>' : '')+
+    '<tbody>'+rows.map(function(r){ return '<tr>'+r.map(function(c, i){ return '<td'+(i === 0 && r.length === 2 ? ' class="k"' : '')+'>'+c+'</td>'; }).join("")+'</tr>'; }).join("")+'</tbody></table></div>';
+}
+function wireGo(root){
+  $$("[data-go]", root).forEach(function(b){
+    b.addEventListener("click", function(){ var p = b.getAttribute("data-go").split("/"); startPractice({sec:p[0], n:parseInt(p[1], 10), kind:p[2]}); });
+  });
+  $$("[data-open]", root).forEach(function(b){
+    b.addEventListener("click", function(){ guideAt = b.getAttribute("data-open"); store.set("guide", guideAt); showTab("guide"); });
+  });
+}
+
+function renderStart(){
+  var S = APP.start, root = $("#startRoot");
+  root.innerHTML = '<div class="ga-sec"><h2>'+(S.title || "Start here")+'</h2>'+divider()+
+    '<p class="lead-in">'+S.intro+'</p>'+(S.html || '')+
+    (S.tables || []).map(function(t){ return '<h3>'+t.h+'</h3>'+(t.note ? '<p class="lead-in">'+t.note+'</p>' : '')+tableHtml(t.rows, t.head); }).join("")+
+    (S.after || '')+
+    '<div class="ga-go">'+(S.go || []).map(function(g, i){ return '<button class="btn'+(i === 0 ? ' primary' : '')+'" type="button" '+(g[1].indexOf("open:") === 0 ? 'data-open="'+g[1].slice(5)+'"' : 'data-go="'+g[1]+'"')+'>'+g[0]+'</button>'; }).join("")+'</div></div>';
+  wireGo(root);
+  if(APP.afterStart) APP.afterStart(root);
+}
+
+function sectionHtml(s){
+  var h = '<div class="ga-sec" id="sec-'+s.id+'"><h2>'+s.title+'</h2>'+divider();
+  if(s.head) h += '<div class="ga-box">'+(s.head.pages ? '<h4>'+s.head.pages+'</h4>' : '')+
+    (s.head.question ? '<p><b>Central question:</b> '+s.head.question+'</p>' : '')+(s.head.goals ? '<p><b>Learning goals:</b> '+s.head.goals+'</p>' : '')+'</div>';
+  if(s.intro) h += '<p class="lead-in">'+s.intro+'</p>';
+  if(s.html) h += s.html;
+  if(s.terms && s.terms.length) h += '<h3>'+(s.termsTitle || "Key terms")+'</h3>'+tableHtml(s.terms);
+  if(s.concepts && s.concepts.length) h += '<h3>'+(s.conceptsTitle || "Core concepts")+'</h3>'+s.concepts.map(function(k, i){
+    return '<div class="ga-box"><h4>'+(s.noNumbers ? '' : (i+1)+'. ')+k.h+(k.p ? ' <span>('+k.p+')</span>' : '')+'</h4><p>'+k.a+'</p>'+(k.ex ? '<p class="ex"><b>Example.</b> '+k.ex+'</p>' : '')+'</div>';
+  }).join("");
+  if(s.htmlAfter) h += s.htmlAfter;
+  if(s.review && s.review.length) h += '<h3>'+(s.reviewTitle || "Review and application")+'</h3><p class="lead-in">Say your answer first, then open it.</p>'+
+    s.review.map(function(r){ return '<details class="ga-rv"><summary>'+r[0]+'</summary><div class="ga-a">'+r[1]+'</div></details>'; }).join("");
+  if(s.checks && s.checks.length) h += '<h3>'+(APP.pcTitle || "Practice check")+'</h3>'+s.checks.map(function(p){
+    return '<details class="ga-rv"><summary><b>'+p.n+'</b>&nbsp; '+p.q+'</summary><div class="ga-a"><ol type="A">'+p.o.map(function(o, j){ return '<li'+(j === p.a ? ' class="ok"' : '')+'>'+o+'</li>'; }).join("")+'</ol><p><b>Answer: '+"ABCDE"[p.a]+'.</b> '+p.e+'</p></div></details>';
+  }).join("");
+  if(s.flags && s.flags.length) h += '<div class="ga-box flag"><h4>Check the reading</h4>'+s.flags.map(function(f){ return '<p>'+f+'</p>'; }).join("")+'</div>';
+  if(QB.some(function(b){ return b.s === s.id; }) || CHECKS.some(function(x){ return x.s === s.id; }))
+    h += '<div class="ga-go"><button class="btn primary" type="button" data-go="'+s.id+'/0/all">Practice: '+(s.nav || s.title)+'</button></div>';
+  return h + '</div>';
+}
+var STOPS = SEC_IDS.concat(APP.cross ? ["x"] : []);
+var guideAt = store.get("guide"); if(STOPS.indexOf(guideAt) < 0) guideAt = STOPS[0];
+function stopName(id){ return id === "x" ? APP.cross.title : secName(id); }
+function renderGuide(){
+  var root = $("#guideRoot");
+  var at = STOPS.indexOf(guideAt), prev = STOPS[at-1], next = STOPS[at+1];
+  var body;
+  if(guideAt === "x"){
+    var X = APP.cross;
+    body = '<div class="ga-sec"><h2>'+X.title+'</h2>'+divider()+(X.theme ? '<p class="lead-in">'+X.theme+'</p>' : '')+(X.html || '')+
+      (X.items || []).map(function(r){ return '<details class="ga-rv"><summary>'+r[0]+'</summary><div class="ga-a">'+r[1]+'</div></details>'; }).join("")+'</div>';
+  } else body = sectionHtml(SEC[guideAt]);
+  root.innerHTML =
+    '<div class="ga-pick"><span class="label">Section</span><select id="guideSel" aria-label="Section">'+STOPS.map(function(id, i){ return '<option value="'+id+'"'+(id === guideAt ? ' selected' : '')+'>'+(i+1)+'. '+stopName(id)+'</option>'; }).join("")+'</select></div>'+
+    '<p class="ga-count">'+(at+1)+' of '+STOPS.length+'</p>'+body+
+    '<div class="ga-nav">'+(prev ? '<button class="btn" type="button" data-to="'+prev+'">&lsaquo; '+stopName(prev)+'</button>' : '<span></span>')+
+    (next ? '<button class="btn" type="button" data-to="'+next+'">'+stopName(next)+' &rsaquo;</button>' : '')+'</div>';
+  var go = function(v){ guideAt = v; store.set("guide", v); renderGuide(); var t = $("#tab-guide"); if(t && t.scrollIntoView) t.scrollIntoView({block:"start"}); };
+  $("#guideSel").addEventListener("change", function(){ go(this.value); });
+  $$("[data-to]", root).forEach(function(b){ b.addEventListener("click", function(){ go(b.getAttribute("data-to")); }); });
+  wireGo(root);
+  if(APP.afterGuide) APP.afterGuide(root, guideAt);
+}
+
+var pCfg = {sec:"all", n:15, kind:"all"};
+try{ var sv = JSON.parse(store.get("practice") || "null"); if(sv && sv.sec) pCfg = sv; }catch(e){}
+var quiz = null;
+function renderSetup(){
+  var set = $("#practiceSet");
+  if(STOPS.indexOf(pCfg.sec) < 0 && pCfg.sec !== "all") pCfg.sec = "all";
+  var kinds = kindsFor(pCfg.sec);
+  if(!kinds.some(function(k){ return k[0] === pCfg.kind; })) pCfg.kind = "all";
+  set.innerHTML =
+    '<div class="row"><span class="label">Section</span><select id="pSec" aria-label="Section"><option value="all">All sections</option>'+
+      SEC_IDS.map(function(id){ return '<option value="'+id+'"'+(id === pCfg.sec ? ' selected' : '')+'>'+secName(id)+'</option>'; }).join("")+'</select></div>'+
+    '<div class="row"><span class="label">Length</span>'+segHtml("n", pCfg.n, [[10,"10"],[15,"15"],[25,"25"],[0,"All"]])+'</div>'+
+    '<div class="row"><span class="label">Kind</span>'+segHtml("kind", pCfg.kind, kinds)+'</div>';
+  $("#pSec").addEventListener("change", function(){ pCfg.sec = this.value; startPractice(pCfg); });
+  $$('#practiceSet .seg').forEach(function(seg){
+    seg.addEventListener("click", function(e){
+      var b = e.target.closest ? e.target.closest("button[data-v]") : null; if(!b) return;
+      var k = seg.getAttribute("data-q"), v = b.getAttribute("data-v");
+      pCfg[k] = k === "n" ? parseInt(v, 10) : v; startPractice(pCfg);
+    });
+  });
+}
+function startPractice(cfg){
+  if(cfg) pCfg = {sec:String(cfg.sec), n:cfg.n, kind:cfg.kind};
+  store.set("practice", JSON.stringify(pCfg));
+  renderSetup();
+  if(!quiz) quiz = makeQuiz($("#practiceQuiz"), function(){ return practiceQuestions(pCfg); });
+  quiz.start(null);
+  if(currentTab !== "practice") showTab("practice", true);
+}
+
+/* ---------------------------------------------------------------- tabs */
+var TABS = ["start","guide","practice"].concat((APP.tabs || []).map(function(t){ return t.id; }));
+var currentTab = "start", rendered = {}, KEYS = {};
+KEYS.practice = function(e){ return quiz ? quiz.keys(e) : false; };
+(APP.tabs || []).forEach(function(t){ if(t.keys) KEYS[t.id] = t.keys; });
+function showTab(id, noRender){
+  currentTab = id;
+  $$(".topic-btn").forEach(function(b){ b.setAttribute("aria-selected", String(b.getAttribute("data-topic") === id)); });
+  $$(".topic").forEach(function(s){ s.hidden = (s.id !== "tab-"+id); });
+  if(id === "start" && !rendered.start){ renderStart(); rendered.start = 1; }
+  if(id === "guide") renderGuide();
+  if(id === "practice" && !noRender){ if(!quiz) startPractice(pCfg); }
+  (APP.tabs || []).forEach(function(t){ if(t.id === id && !rendered[id]){ t.render($("#"+id+"Root")); rendered[id] = 1; } });
+  store.set("tab", id);
+}
+(function buildShell(){
+  var nav = $(".topics"), main = $("main");
+  var labels = [["start","Start here"],["guide","The study guide"],["practice","Practice"]].concat((APP.tabs || []).map(function(t){ return [t.id, t.label]; }));
+  if(APP.tabOrder) labels.sort(function(a, b){ return APP.tabOrder.indexOf(a[0]) - APP.tabOrder.indexOf(b[0]); });
+  nav.innerHTML = labels.map(function(l){ return '<button class="topic-btn" role="tab" type="button" data-topic="'+l[0]+'" aria-selected="false">'+l[1]+'</button>'; }).join("");
+  var intros = APP.intros || {};
+  main.innerHTML =
+    '<section class="topic" id="tab-start" hidden>'+(intros.start ? '<p class="intro">'+intros.start+'</p>' : '')+'<div id="startRoot"></div></section>'+
+    '<section class="topic" id="tab-guide" hidden>'+(intros.guide ? '<p class="intro">'+intros.guide+'</p>' : '')+'<div id="guideRoot"></div></section>'+
+    '<section class="topic" id="tab-practice" hidden>'+(intros.practice ? '<p class="intro">'+intros.practice+'</p>' : '')+
+      '<p class="hint">Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p><div class="qset" id="practiceSet"></div><div id="practiceQuiz"></div></section>'+
+    (APP.tabs || []).map(function(t){ return '<section class="topic" id="tab-'+t.id+'" hidden>'+(t.intro ? '<p class="intro">'+t.intro+'</p>' : '')+'<div id="'+t.id+'Root"></div></section>'; }).join("");
+  $$(".topic-btn").forEach(function(b){
+    b.addEventListener("click", function(){ showTab(b.getAttribute("data-topic")); var t = $(".topics"); if(t && window.scrollTo) window.scrollTo({top:t.offsetTop - 8, behavior:"smooth"}); });
+  });
+})();
+document.addEventListener("keydown", function(e){
+  var t = e.target, tag = (t && t.tagName) || "";
+  if(/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+  if(tag === "BUTTON" && (e.key === " " || e.key === "Enter")) return;
+  var h = KEYS[currentTab];
+  if(!h){ var td = (APP.tabs || []).filter(function(x){ return x.id === currentTab; })[0]; h = td && td.keys; }
+  if(h && h(e)) e.preventDefault();
+});
+(function(){
+  var t = store.get("tab");
+  showTab(t && TABS.indexOf(t) >= 0 ? t : "start");
+})();
+
+/* ---- offline copy: the service worker keeps the page on the phone ---- */
+if("serviceWorker" in navigator && /^https?:/.test(location.protocol)){
+  navigator.serviceWorker.register("sw.js").catch(function(){});
+}
+
+})();
+</script>
+</body>
+</html>

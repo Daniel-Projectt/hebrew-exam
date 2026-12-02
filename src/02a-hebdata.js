@@ -1,0 +1,133 @@
+/* ================================================================ Hebrew data, copied unchanged from the Greek site (greek-alphabet, Hebrew tab, 21-oct):
+   Basics of Biblical Hebrew ch. 1-3 handout and the class vocabulary list (60 words). */
+var HLETTERS = [
+ {n:1,  g:"א", name:"Alef",   sound:"silent",          tr:"ʾ"},
+ {n:2,  g:"ב", name:"Bet",    sound:"b as in boy",     tr:"b", bgdkpt:true},
+ {n:3,  g:"ג", name:"Gimel",  sound:"g as in God",     tr:"g", bgdkpt:true},
+ {n:4,  g:"ד", name:"Dalet",  sound:"d as in day",     tr:"d", bgdkpt:true},
+ {n:5,  g:"ה", name:"He",     sound:"h as in hay",     tr:"h"},
+ {n:6,  g:"ו", name:"Waw",    sound:"w as in way",     tr:"w"},
+ {n:7,  g:"ז", name:"Zayin",  sound:"z as in Zion",    tr:"z"},
+ {n:8,  g:"ח", name:"Ḥet",    sound:"ch as in Bach",   tr:"ḥ"},
+ {n:9,  g:"ט", name:"Ṭet",    sound:"t as in toy",     tr:"ṭ"},
+ {n:10, g:"י", name:"Yod",    sound:"y as in yes",     tr:"y"},
+ {n:11, g:"כ", name:"Kaf",    sound:"k as in king",    tr:"k", bgdkpt:true, fin:"ך"},
+ {n:12, g:"ל", name:"Lamed",  sound:"l as in lion",    tr:"l"},
+ {n:13, g:"מ", name:"Mem",    sound:"m as in mother",  tr:"m", fin:"ם"},
+ {n:14, g:"נ", name:"Nun",    sound:"n as in now",     tr:"n", fin:"ן"},
+ {n:15, g:"ס", name:"Samek",  sound:"s as in sin",     tr:"s"},
+ {n:16, g:"ע", name:"Ayin",   sound:"silent",          tr:"ʿ"},
+ {n:17, g:"פ", name:"Pe",     sound:"p as in pastor",  tr:"p", bgdkpt:true, fin:"ף"},
+ {n:18, g:"צ", name:"Tsade",  sound:"ts as in boots",  tr:"ṣ", fin:"ץ"},
+ {n:19, g:"ק", name:"Qof",    sound:"k as in king",    tr:"q"},
+ {n:20, g:"ר", name:"Resh",   sound:"r as in run",     tr:"r"},
+ {n:21, g:"שׂ", name:"Sin",   sound:"s as in sin",     tr:"ś"},
+ {n:22, g:"שׁ", name:"Shin",  sound:"sh as in ship",   tr:"š"},
+ {n:23, g:"ת", name:"Taw",    sound:"t as in toy",     tr:"t", bgdkpt:true}
+];
+/* the handout's ten look-alike groups and three sound-alike pairs (by letter name) */
+var HLOOK = [["Bet","Kaf"],["Gimel","Nun"],["He","Ḥet","Taw"],["Sin","Shin"],["final Mem","Samek"],["Dalet","Resh"],["Tsade","Ayin"],["Waw","Zayin"],["Waw","final Nun"],["final Kaf","final Nun"]];
+var HSOUND_ALIKE = [["Ṭet","Taw with daghesh lene"],["Qof","Kaf with daghesh lene"],["Samek","Sin"]];
+var HFINALS = [
+ {name:"Kaf",   reg:"כ", fin:"ך", ex:"דר<b>ך</b>", tr:"drk",  mean:"road, way"},
+ {name:"Mem",   reg:"מ", fin:"ם", ex:"ע<b>ם</b>",  tr:"ʿm",   mean:"nation, people"},
+ {name:"Nun",   reg:"נ", fin:"ן", ex:"זק<b>ן</b>", tr:"zqn",  mean:"old man, elder"},
+ {name:"Pe",    reg:"פ", fin:"ף", ex:"כס<b>ף</b>", tr:"ksp",  mean:"money, silver"},
+ {name:"Tsade", reg:"צ", fin:"ץ", ex:"אר<b>ץ</b>", tr:"ʾrṣ",  mean:"earth, land"}
+];
+var HBGDKPT = [
+ {name:"Bet",   g:"ב", hard:"b as in boy",    htr:"b", soft:"v as in vine",        str:"ḇ"},
+ {name:"Gimel", g:"ג", hard:"g as in God",    htr:"g", soft:"gh as in aghast",     str:"ḡ"},
+ {name:"Dalet", g:"ד", hard:"d as in day",    htr:"d", soft:"dh as in the",        str:"ḏ"},
+ {name:"Kaf",   g:"כ", hard:"k as in king",   htr:"k", soft:"ch as in Bach",       str:"ḵ"},
+ {name:"Pe",    g:"פ", hard:"p as in pastor", htr:"p", soft:"ph as in alphabet",   str:"p̄"},
+ {name:"Taw",   g:"ת", hard:"t as in toy",    htr:"t", soft:"th as in thin",       str:"ṯ"}
+];
+/* every vowel shown on בּ, as on the handout's charts */
+var HVOWELS = [
+ {name:"Pathach",       g:"בַּ",  cls:"short",        type:"a", sound:"a as in bat",     tr:"a"},
+ {name:"Seghol",        g:"בֶּ",  cls:"short",        type:"e", sound:"e as in better",  tr:"e"},
+ {name:"Hireq",         g:"בִּ",  cls:"short",        type:"i", sound:"i as in bitter",  tr:"i"},
+ {name:"Qamets Hatuf",  g:"בָּ",  cls:"short",        type:"o", sound:"o as in bottle",  tr:"o", twin:"Qamets"},
+ {name:"Qibbuts",       g:"בֻּ",  cls:"short",        type:"u", sound:"u as in ruler",   tr:"u"},
+ {name:"Qamets",        g:"בָּ",  cls:"changeable",   type:"a", sound:"a as in father",  tr:"ā", twin:"Qamets Hatuf"},
+ {name:"Tsere",         g:"בֵּ",  cls:"changeable",   type:"e", sound:"e as in they",    tr:"ē"},
+ {name:"Holem",         g:"בֹּ",  cls:"changeable",   type:"o", sound:"o as in role",    tr:"ō"},
+ {name:"Qamets Yod",    g:"בָּי", cls:"unchangeable", type:"a", sound:"ou as in bought", tr:"â"},
+ {name:"Tsere Yod",     g:"בֵּי", cls:"unchangeable", type:"e", sound:"e as in they",    tr:"ê"},
+ {name:"Seghol Yod",    g:"בֶּי", cls:"unchangeable", type:"e", sound:"e as in better",  tr:"ê"},
+ {name:"Hireq Yod",     g:"בִּי", cls:"unchangeable", type:"i", sound:"i as in machine", tr:"î"},
+ {name:"Holem Waw",     g:"בּוֹ", cls:"unchangeable", type:"o", sound:"o as in role",    tr:"ô"},
+ {name:"Shureq",        g:"בּוּ", cls:"unchangeable", type:"u", sound:"u as in ruler",   tr:"û"},
+ {name:"Hateph Pathach",g:"בֲּ",  cls:"reduced",      type:"a", sound:"a as in amuse",   tr:"ă"},
+ {name:"Hateph Seghol", g:"בֱּ",  cls:"reduced",      type:"e", sound:"a as in amuse",   tr:"ĕ"},
+ {name:"Hateph Qamets", g:"בֳּ",  cls:"reduced",      type:"o", sound:"a as in amuse",   tr:"ŏ"}
+];
+var HVCLASS = {short:"Short", changeable:"Changeable long", unchangeable:"Unchangeable long", reduced:"Reduced (hateph)"};
+var HDEFECTIVE = [
+ {from:"Holem Waw", to:"Holem",   full:"שׁוֹפָר", def:"שֹׁפָר", mean:"ram’s horn"},
+ {from:"Shureq",    to:"Qibbuts", full:"מַדּוּעַ", def:"מַדֻּעַ", mean:"why?"},
+ {from:"Hireq Yod", to:"Hireq",   full:"דָּוִיד", def:"דָּוִד", mean:"David"}
+];
+var HVOCAB = [
+ {l:1,h:"וְ",pos:"conjunction",g:"and, but, now"},
+ {l:1,h:"הַ",pos:"article",g:"the"},
+ {l:1,h:"לְ",pos:"preposition",g:"to, for"},
+ {l:1,h:"בְּ",pos:"preposition",g:"in, with, by"},
+ {l:1,h:"כֹּל",pos:"adjective",g:"all, every"},
+ {l:1,h:"לֹא",pos:"negative particle",g:"no, not"},
+ {l:1,h:"יהוה",pos:"proper noun",g:"LORD"},
+ {l:1,h:"אֱלֹהִים",pos:"masculine noun",g:"God, gods"},
+ {l:1,h:"אָדוֹן",pos:"masculine noun",g:"Lord"},
+ {l:1,h:"שָׁלוֹם",pos:"masculine noun",g:"peace"},
+ {l:2,h:"אֵת",pos:"particle",g:"sign of the accusative"},
+ {l:2,h:"בֵּן",pos:"masculine noun",g:"son"},
+ {l:2,h:"מֶלֶךְ",pos:"masculine noun",g:"king"},
+ {l:2,h:"אֶרֶץ",pos:"feminine noun",g:"land, earth"},
+ {l:2,h:"יוֹם",pos:"masculine noun",g:"day"},
+ {l:2,h:"בַּיִת",pos:"masculine noun",g:"house"},
+ {l:2,h:"עַם",pos:"masculine noun",g:"people, nation"},
+ {l:2,h:"הוּא",pos:"pronoun",g:"he"},
+ {l:2,h:"הִיא",pos:"pronoun",g:"she"},
+ {l:2,h:"מִי",pos:"pronoun",g:"who?"},
+ {l:3,h:"אָמַר",pos:"verb",g:"to say"},
+ {l:3,h:"הָיָה",pos:"verb",g:"to be"},
+ {l:3,h:"נָתַן",pos:"verb",g:"to give"},
+ {l:3,h:"הָלַךְ",pos:"verb",g:"to walk"},
+ {l:3,h:"שָׁמַע",pos:"verb",g:"to hear"},
+ {l:3,h:"שׁוּב",pos:"verb",g:"to return, repent"},
+ {l:3,h:"יָדַע",pos:"verb",g:"to know"},
+ {l:3,h:"בָּרַךְ",pos:"verb",g:"to bless"},
+ {l:3,h:"אָהַב",pos:"verb",g:"to love"},
+ {l:3,h:"בָּרָא",pos:"verb",g:"to create"},
+ {l:4,h:"יָד",pos:"feminine noun",g:"hand"},
+ {l:4,h:"אֶחָד",pos:"adjective",g:"one"},
+ {l:4,h:"טוֹב",pos:"adjective",g:"good, beautiful"},
+ {l:4,h:"רַע",pos:"adjective",g:"evil"},
+ {l:4,h:"צַדִּיק",pos:"adjective",g:"righteous"},
+ {l:4,h:"גִּבּוֹר",pos:"adjective",g:"mighty"},
+ {l:4,h:"הָלַל",pos:"verb (piel)",g:"to praise"},
+ {l:4,h:"קָדוֹשׁ",pos:"adjective",g:"holy"},
+ {l:4,h:"חֵן",pos:"masculine noun",g:"grace"},
+ {l:4,h:"שַׁבָּת",pos:"noun (both genders)",g:"Sabbath, day of rest"},
+ {l:5,h:"אִישׁ",pos:"masculine noun",g:"man, husband"},
+ {l:5,h:"דָּבָר",pos:"masculine noun",g:"word"},
+ {l:5,h:"אָב",pos:"masculine noun",g:"father"},
+ {l:5,h:"עֶבֶד",pos:"masculine noun",g:"servant"},
+ {l:5,h:"אִשָּׁה",pos:"feminine noun",g:"woman, wife"},
+ {l:5,h:"דֶּרֶךְ",pos:"masculine or feminine noun",g:"way"},
+ {l:5,h:"לֵב",pos:"masculine noun",g:"heart"},
+ {l:5,h:"גּוֹי",pos:"masculine noun",g:"nation, Gentile"},
+ {l:5,h:"אָדָם",pos:"masculine noun",g:"man, humankind"},
+ {l:5,h:"צָבָא",pos:"masculine noun",g:"army"},
+ {l:6,h:"שָׁמַיִם",pos:"masculine noun",g:"heavens"},
+ {l:6,h:"רוּחַ",pos:"feminine noun",g:"spirit, breath, wind"},
+ {l:6,h:"נָבִיא",pos:"masculine noun",g:"prophet"},
+ {l:6,h:"בְּרִית",pos:"feminine noun",g:"covenant"},
+ {l:6,h:"חֶסֶד",pos:"masculine noun",g:"loyal love, lovingkindness"},
+ {l:6,h:"תּוֹרָה",pos:"feminine noun",g:"law"},
+ {l:6,h:"כָּבוֹד",pos:"masculine noun",g:"glory"},
+ {l:6,h:"מִצְוָה",pos:"feminine noun",g:"commandment"},
+ {l:6,h:"חָכְמָה",pos:"feminine noun",g:"wisdom"},
+ {l:6,h:"כְּתוּבִים",pos:"masculine noun",g:"writings"}
+];

@@ -1,0 +1,58 @@
+/* ================================================================ grammar questions (section III of his guide) */
+QB = QB.concat([
+{s:"overview",t:"mc",q:"Which part of the exam asks you to write Hebrew words in English letters?",a:"Transliteration",w:["Vocabulary","Pronunciation","Grammar"],e:"Transliteration = Hebrew letters and vowels into English letters."},
+{s:"overview",t:"tf",q:"The vocabulary on the exam comes from your six lists (60 words).",a:true,e:"Lists 1&ndash;6, 60 words, in the Words tab."},
+/* nouns */
+{s:"nouns",t:"mc",q:"In "+he("דְּבַר יהוה")+" (the word of the LORD), which noun is in the construct state?",a:he("דְּבַר")+" (word), the first noun",w:[he("יהוה")+" (LORD), the second noun","Both nouns are construct","Neither: it is an adjective phrase"],e:"The construct comes first and means &ldquo;word of.&rdquo;"},
+{s:"nouns",t:"mc",q:"Which state is the normal dictionary form of a noun?",a:"Absolute",w:["Construct","Predicate","Attributive"],e:"Absolute = dictionary form; construct = the bound &ldquo;of&rdquo; form."},
+{s:"nouns",t:"tf",q:"A noun in the construct state never takes the article.",a:true,e:"Definiteness comes from the absolute noun at the end of the chain."},
+{s:"nouns",t:"mc",q:"How do you translate "+he("דְּבַר הַמֶּלֶךְ")+"?",a:"The word of the king",w:["A word of a king","The king&rsquo;s good word","The word is the king"],e:"The absolute "+he("הַמֶּלֶךְ")+" is definite, so the whole chain is: the word of the king."},
+{s:"nouns",t:"mc",q:"The masculine plural ending "+he("ִים")+" in the construct becomes:",a:he("ֵי"),w:[he("וֹת"),he("ַת"),he("ָה")],e:he("בָּנִים")+" (sons) &rarr; "+he("בְּנֵי יִשְׂרָאֵל")+" (sons of Israel)."},
+{s:"nouns",t:"mc",q:he("תּוֹרָה")+" (law) in the construct is "+he("תּוֹרַת")+". Which change happened?",a:"The feminine "+he("ָה")+" became "+he("ַת"),w:["The masculine "+he("ִים")+" became "+he("ֵי"),"The article was added to the front","A pronominal suffix was added"],e:he("תּוֹרַת מֹשֶׁה")+" = the law of Moses."},
+{s:"nouns",t:"tf",q:"In a construct chain, the article goes on the first noun to make the phrase definite.",a:false,e:"The article goes on the last (absolute) noun only."},
+/* prepositions */
+{s:"preps",t:"mc",q:"Which three prepositions are inseparable (written as a prefix)?",a:he("בְּ כְּ לְ"),w:[he("אֶל עַל עִם"),he("בְּ עַל לְ"),he("מִן עַד לְ")],e:he("בְּ")+" in/with/by, "+he("כְּ")+" like/as, "+he("לְ")+" to/for."},
+{s:"preps",t:"mc",q:"What does "+he("כְּ")+" mean?",a:"Like, as",w:["In, with, by","To, for","From, out of"],e:he("כְּ")+" = like, as. "+he("בְּ")+" = in; "+he("לְ")+" = to."},
+{s:"preps",t:"mc",q:"Why is "+he("לַמֶּלֶךְ")+" (to the king) written with "+he("לַ")+" and no "+he("ה")+"?",a:"The article&rsquo;s "+he("ה")+" drops and the preposition takes its vowel",w:["The preposition drops and the article takes its vowel","The "+he("ה")+" became a daghesh lene in the "+he("ל"),"A pronominal suffix replaced the article"],e:"Inseparable preposition + article: the "+he("ה")+" drops out: lammeleḵ."},
+{s:"preps",t:"mc",q:"Which of these is a separable preposition?",a:he("עַל")+" (on, upon)",w:[he("בְּ")+" (in)",he("לְ")+" (to, for)",he("כְּ")+" (like)"],e:"Separable prepositions stand as their own word: "+he("עַל, אֶל, עִם")+"."},
+{s:"preps",t:"tf",q:he("מִן")+" (from) can stand alone or be prefixed to the next word as "+he("מִ")+".",a:true,e:"Prefixed, it leaves a daghesh forte in the next letter: "+he("מִמֶּלֶךְ")+"."},
+{s:"preps",t:"mc",q:"How do you read "+he("בַּבַּיִת")+"?",a:"babbayit &mdash; in the house",w:["bəbayit &mdash; in a house","habbayit &mdash; the house","babbayit &mdash; to the house"],e:he("בְּ")+" + article + "+he("בַּיִת")+" = in the house."},
+/* adjectives */
+{s:"adjectives",t:"mc",q:"The pattern a-n-a-adj ("+he("הַמֶּלֶךְ הַטּוֹב")+") is:",a:"Attributive: the good king",w:["Predicate: the king is good","Substantival: the good one","Construct: the king of good"],e:"Article on both noun and adjective = attributive."},
+{s:"adjectives",t:"mc",q:"The pattern a-n-adj ("+he("הַמֶּלֶךְ טוֹב")+") is:",a:"Predicate: the king is good",w:["Attributive: the good king","Substantival: the good one","Attributive: a good king"],e:"Definite noun, adjective without the article = predicate."},
+{s:"adjectives",t:"mc",q:he("טוֹב הַמֶּלֶךְ")+" (adj-a-n) means:",a:"The king is good",w:["The good king","A good king","The good one of the king"],e:"Adjective before the noun and without the article = predicate."},
+{s:"adjectives",t:"mc",q:he("הַצַּדִּיק")+" standing alone (&ldquo;the righteous one&rdquo;) is an adjective used:",a:"Substantivally",w:["Attributively","Predicatively","In the construct"],e:"An adjective used as a noun is substantival."},
+{s:"adjectives",t:"mc",q:"In Isaiah 6:3, "+he("קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת")+", the adjective is used:",a:"Predicatively: holy is the LORD of hosts",w:["Attributively: the holy LORD of hosts","Substantivally: the holy ones of the LORD","In the construct: the holiness of the LORD"],e:"Adjective first, no article, definite noun after = predicate (adj-a-n)."},
+{s:"adjectives",t:"tf",q:"An attributive adjective usually comes before its noun.",a:false,e:"Attributive adjectives follow the noun; predicate adjectives can come before or after."},
+{s:"adjectives",t:"tf",q:"A predicate adjective never takes the article.",a:true,e:"That is how you spot it."},
+/* pronouns */
+{s:"pronouns",t:"mc",q:"A pronominal suffix on a <b>noun</b> shows:",a:"Possession (my, his, your)",w:["The direct object (me, him, you)","The subject (I, he, you)","The construct state"],e:"On nouns = possession; on verbs = direct object."},
+{s:"pronouns",t:"mc",q:"A pronominal suffix on a <b>verb</b> shows:",a:"The direct object (me, him, you)",w:["Possession (my, his, your)","The subject (I, he, you)","The stem of the verb"],e:he("יְבָרֶכְךָ")+" = he will bless <b>you</b>."},
+{s:"pronouns",t:"mc",q:"What does "+he("תּוֹרָתוֹ")+" mean?",a:"His law",w:["My law","Your law","Their law"],e:he("וֹ")+" = his / him."},
+{s:"pronouns",t:"mc",q:"What does "+he("בְּרִיתִי")+" mean?",a:"My covenant",w:["His covenant","Our covenant","Your covenant"],e:he("ִי")+" = my / me."},
+{s:"pronouns",t:"mc",q:"Which independent pronoun means &ldquo;I&rdquo;?",a:he("אֲנִי"),w:[he("אַתָּה"),he("הוּא"),he("אֲנַחְנוּ")],e:he("אֲנִי")+" (or "+he("אָנֹכִי")+") = I; "+he("אֲנַחְנוּ")+" = we."},
+{s:"pronouns",t:"mc",q:"In "+he("יְבָרֶכְךָ יְהוָה")+" (Num 6:24), the suffix "+he("ךָ")+" is:",a:"The direct object: the LORD bless you",w:["Possession: the LORD&rsquo;s blessing","The subject: you bless the LORD","Possession: your LORD blesses"],e:"Suffix on a verb = direct object."},
+{s:"pronouns",t:"tf",q:"Independent pronouns are attached to the end of nouns.",a:false,e:"Independent pronouns stand alone; suffixes attach."},
+/* word order */
+{s:"order",t:"mc",q:"What is the normal word order of a Hebrew clause?",a:"Verb, subject, direct object, modifier",w:["Subject, verb, direct object, modifier","Subject, direct object, verb, modifier","Modifier, verb, subject, direct object"],e:"V-S-DO-M."},
+{s:"order",t:"mc",q:"In "+he("וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ")+" (Gen 1:27), which word is the subject?",a:he("אֱלֹהִים")+" (God)",w:[he("וַיִּבְרָא")+" (and he created)",he("הָאָדָם")+" (the man)",he("בְּצַלְמוֹ")+" (in his image)"],e:"V "+he("וַיִּבְרָא")+", S "+he("אֱלֹהִים")+", DO "+he("אֶת־הָאָדָם")+", M "+he("בְּצַלְמוֹ")+"."},
+{s:"order",t:"mc",q:"In the same verse, "+he("בְּצַלְמוֹ")+" (in his image) is the:",a:"Modifier",w:["Direct object","Subject","Verb"],e:"A prepositional phrase is a modifier, last in V-S-DO-M."},
+{s:"order",t:"mc",q:"What does "+he("אֵת")+" / "+he("אֶת־")+" mark?",a:"A definite direct object",w:["The subject of the verb","A construct noun","An indefinite modifier"],e:"Your list: the sign of the accusative (direct object). It is not translated."},
+{s:"order",t:"tf",q:"In Genesis 1:1, "+he("בְּרֵאשִׁית")+" comes before the verb, which puts weight on it.",a:true,e:"Putting the modifier first stresses it."},
+/* verbs */
+{s:"verbs",t:"mc",q:"The perfect usually describes:",a:"Completed action",w:["Continuous (incomplete) action","A command to someone","A wish in the third person"],e:"Perfect = completed; imperfect = continuous."},
+{s:"verbs",t:"mc",q:"The imperfect usually describes:",a:"Continuous (incomplete) action",w:["Completed action","A command to the second person","Only past events"],e:"Imperfect = continuous, translated present or future."},
+{s:"verbs",t:"mc",q:"How do you spot an imperfect?",a:"It is built with prefixes ("+he("י ת א נ")+")",w:["It is built only with endings","It always has a daghesh forte","It always ends in "+he("ָה")],e:he("יִקְטֹל")+" he will kill; the perfect "+he("קָטַל")+" uses endings."},
+{s:"verbs",t:"mc",q:"Which three persons do Hebrew verbs have?",a:"1st, 2nd and 3rd",w:["1st and 3rd only","2nd and 3rd only","1st, 2nd, 3rd and 4th"],e:"Person 1, 2, 3; genders masculine, feminine, common; numbers singular, plural."},
+{s:"verbs",t:"mc",q:"Besides masculine and feminine, verbs can be:",a:"Common (one form for both)",w:["Neuter","Dual","Reflexive"],e:"Common gender, as in the 1st person."},
+{s:"verbs",t:"mc",q:"The stems express two things. Which pair?",a:"Kind of action (simple, intensive, causative) and voice (active, passive, reflexive)",w:["Tense (past, future) and mood (real, unreal)","Person (1, 2, 3) and number (singular, plural)","Gender (masculine, feminine) and definiteness"],e:"His guide: kind of action and voice."},
+{s:"verbs",t:"mc",q:"Which stem is simple active?",a:"Qal",w:["Piel","Hiphil","Niphal"],e:"Qal = simple active; Niphal = simple passive; Piel = intensive; Hiphil = causative."},
+{s:"verbs",t:"mc",q:"Which stem is causative active?",a:"Hiphil",w:["Hophal","Piel","Hithpael"],e:"Hiphil = causative active; Hophal = causative passive."},
+{s:"verbs",t:"mc",q:"Which stem is intensive reflexive?",a:"Hithpael",w:["Niphal","Pual","Hophal"],e:"Hithpael = intensive reflexive."},
+{s:"verbs",t:"mc",q:"An imperative is a command in which person?",a:"2nd person",w:["1st person","3rd person","Any person"],e:"Imperative 2nd, jussive 3rd, cohortative 1st."},
+{s:"verbs",t:"mc",q:he("יְהִי אוֹר")+" &mdash; &ldquo;let there be light&rdquo; (Gen 1:3) &mdash; is a:",a:"Jussive (3rd person)",w:["Cohortative (1st person)","Imperative (2nd person)","Perfect (completed)"],e:"&ldquo;Let it be&rdquo; in the 3rd person = jussive."},
+{s:"verbs",t:"mc",q:he("נַעֲשֶׂה אָדָם")+" &mdash; &ldquo;let us make man&rdquo; (Gen 1:26) &mdash; is a:",a:"Cohortative (1st person)",w:["Jussive (3rd person)","Imperative (2nd person)","Imperfect (continuous)"],e:"&ldquo;Let us&rdquo; = 1st person = cohortative."},
+{s:"verbs",t:"mc",q:he("שְׁמַע יִשְׂרָאֵל")+" &mdash; &ldquo;Hear, O Israel&rdquo; (Deut 6:4) &mdash; is a:",a:"Imperative (2nd person)",w:["Jussive (3rd person)","Cohortative (1st person)","Perfect (completed)"],e:"A direct command to &ldquo;you&rdquo; = imperative."},
+{s:"verbs",t:"tf",q:"Hebrew verbs have two tenses: perfect and imperfect.",a:true,e:"His guide: perfect and imperfect."},
+{s:"verbs",t:"tf",q:"A jussive is a wish or command in the 1st person (&ldquo;let me, let us&rdquo;).",a:false,e:"That is the cohortative; the jussive is 3rd person."}
+]);
